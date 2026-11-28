@@ -2,11 +2,12 @@
 id: BUG-050
 type: bug
 title: Restore retained Geotemporal latest and historic CLI contracts on admitted SDK versions
-status: Blocked
+status: Closed
 affected_version: 1e2e61bc0a56afe9af75e77170358d93ff6cf9d1
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-11-21
 priority: High
+resolution: Done
 assignee: python-developer
 reporter: project-manager
 component: cli-ontologies

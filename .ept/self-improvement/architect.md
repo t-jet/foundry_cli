@@ -536,3 +536,28 @@ Condition:
 Action:
 
 - Do run the actual authored asset with valid, null, missing-column, string, Boolean, complex, and supported decimal values; inspect what reaches the output write. Check both input and aggregate type guards and compare inline guide code with the runnable asset. Re-run the original failing test after correction before approving.
+## Improvement: bind reused semantic review to current source and definitions
+
+Condition:
+- When approving current SDK guidance using prior independent semantic review
+
+Action:
+- Do compare exact qualified operation/model membership, full frozen source-file SHA values and every current model-definition page SHA with prior accepted proof; review changed behavior pages and fixtures afresh. Don't treat prior counts or passing tests as current semantic approval.
+
+## Improvement: preserve cited proof bytes
+
+Condition:
+- When adding provenance to a proof already cited by SHA in a ticket comment
+
+Action:
+- Do write an addendum at a new path and hash it; don't overwrite the cited artifact. If an overwrite occurs, restore exact cited bytes before ending work.
+
+
+## Improvement: scanner compatibility needs resolved extras graph
+
+Condition:
+- When replacing security scanner to resolve vulnerable transitive dependency
+
+Action:
+- Do inspect full resolved product, dev, and scanner graph with requested extras and patched constraint; direct scanner metadata can hide vulnerable transitive bounds. Record OS/Python scope, report path, package versions, and dry-run limit before recommending CI change.
+

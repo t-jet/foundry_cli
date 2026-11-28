@@ -773,6 +773,7 @@ Condition:
 Action:
 
 - Do derive executable method and wire assertions from pinned SDK source; use current official pages for explicit preview and permission context, mark newer fields as version drift, and require tenant verification for live behavior. Keep diagnostic reviewer records separate from formal TESTCASE approval.
+- Do distinguish a beta example's required `preview=True` authoring choice from SDK validation: an optional SDK preview argument may serialize omission or false without client rejection. Assert the actual wire query and leave server enablement to authorized tenant checks.
 
 ## Improvement: prove proxy routing with local sockets
 
@@ -789,4 +790,70 @@ Condition:
 
 Action:
 - Do copy finished packages into separate indexed channel, verify hashes, then install with own package cache. Don't classify PathNotFound from concurrent channel mutation as product defect; retry once from frozen channel.
+
+## Improvement: test formal case assessors with negative controls
+
+Condition:
+- When formal cases include an executable reader-submission assessor
+
+Action:
+- Do keep source-first expected results in a private oracle, hash the candidate bundle, and reject wrong wire, wrong result, missing typed error, generic evidence, and unclosed responses with explicit mutant checks. Keep semantic scoring and reader isolation with an independent peer; passing the assessor alone cannot approve a case.
+
+## Improvement: verify assertion-based QA launchers reject optimized Python
+
+Condition:
+- When a QA harness uses Python ssert for manifest, gate, or result checks
+
+Action:
+- Do run both normal and python -O launcher probes. Require optimized mode to exit before importing bundled code; otherwise assertion gates can disappear. Bind launcher hash in approved manifest.
+
+## Improvement: protect Markdown backticks in tracker CLI text
+
+Condition:
+- When PowerShell passes Markdown code spans through tracker CLI --text or --description
+
+Action:
+- Do use a single-quoted shell argument for short comments, or a description file under .ept/tmp for long bodies. Read back CLI output to catch backtick escape corruption before handoff.
+
+## Improvement: separate blind discovery from formal reader execution
+
+Condition:
+- When a staged offline reader packet omits exact authorized response/artifact bindings or host isolation proof
+
+Action:
+- Do record local route and missing-prerequisite decisions as partial discovery, with zero executed case count; keep formal testexec Open until bindings and isolation are proven. Never score site activation from metadata alone.
+
+## Improvement: put isolated submodule worktrees in parent temporary folder
+
+Condition:
+- When adding a Git worktree from a submodule with `git -C`
+
+Action:
+- Do pass an absolute destination under parent `.ept/tmp`; relative destinations resolve beneath submodule and create wrong temporary location.
+
+## Improvement: Pin schedule and freshness observations before review
+
+Condition:
+- When formal offline QA case uses schedule launch, job state, or freshness threshold
+
+Action:
+- Do freeze exact launch/build/job statuses, commit timestamps, expected decision, and one negative control in QA-owned case packet before requesting peer review.
+
+
+## Improvement: source-first QA oracle for generated examples
+
+Condition:
+- When developer examples embed EXPECTED request and response literals used by their own assertions
+
+Action:
+- Do extract per-operation method, route, query, body, response type, and named errors from pinned SDK source into QA-owned case evidence. Use that oracle for review; treat example self-checks as runnable readiness only.
+
+
+## Improvement: No-enrollment Beta reader decision
+
+Condition:
+- When blind reader QA covers Beta SDK methods without authorized capability
+
+Action:
+- Do parse distributed stage labels across full owned inventory, record each blocked method and conditional Stable fallback, and assert zero SDK calls before claiming decision PASS; keep live effects BLOCKED.
 

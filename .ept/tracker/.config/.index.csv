@@ -772,16 +772,16 @@ QUESTION-176,question,BA approval of offline development knowledge architecture,
 QUESTION-177,question,Project Owner approval of offline development knowledge architecture,Closed,High,architect,architect,SA-ANA-016,Project Owner,SA-ANA-016/QUESTION-177,2026-10-06,2026-10-06
 BA-DES-015,ba_subtask_design,Design offline development task coverage and acceptance,Closed,High,ba,project-manager,FEATURE-015,,FEATURE-015/BA-DES-015,2026-10-06,2026-10-06
 SA-DES-014,sa_subtask_design,Design local Foundry knowledge contracts and offline verification,Closed,High,architect,project-manager,FEATURE-015,,FEATURE-015/SA-DES-014,2026-10-06,2026-10-06
-DEV-STORY-061,dev_story,Route offline development tasks and audit all skill knowledge dependencies,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-061,2026-10-06,2026-10-06
+DEV-STORY-061,dev_story,Route offline development tasks and audit all skill knowledge dependencies,QA,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-061,2026-10-06,2026-11-23
 DEV-STORY-062,dev_story,Author complete local Python pipeline development procedures,Deployment,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-062,2026-10-06,2026-10-11
 DEV-STORY-063,dev_story,Author local SQL and Code Workspace development procedures,QA,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-063,2026-10-06,2026-10-11
 DEV-STORY-064,dev_story,Author local Ontology Actions and runtime Function procedures,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-064,2026-10-06,2026-10-06
 DEV-STORY-065,dev_story,Author complete local Compute Module development procedures,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-065,2026-10-06,2026-10-07
 DEV-STORY-066,dev_story,Author local React OSDK and Workshop widget development procedures,Deployment,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-066,2026-10-06,2026-10-11
 DEV-STORY-067,dev_story,Author local branch and cross-platform security decision procedures,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-067,2026-10-06,2026-10-07
-DEV-STORY-068,dev_story,Author local production lineage monitoring and support procedures,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-068,2026-10-06,2026-10-07
+DEV-STORY-068,dev_story,Author local production lineage monitoring and support procedures,QA,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-068,2026-10-06,2026-11-24
 DEV-STORY-069,dev_story,Author bounded local REST and SDK recipe contracts,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-069,2026-10-06,2026-10-06
-DEV-STORY-070,dev_story,Verify offline semantic development completeness and publish reviewed skills,Blocked,High,qa-engineer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-070,2026-10-06,2026-11-17
+DEV-STORY-070,dev_story,Verify offline semantic development completeness and publish reviewed skills,Development,High,qa-engineer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-070,2026-10-06,2026-11-21
 QUESTION-178,question,BA approval of SA-DES-014 offline development technical design,Closed,High,ba,architect,SA-DES-014,ba,SA-DES-014/QUESTION-178,2026-10-06,2026-10-06
 QUESTION-179,question,Project Owner approval of SA-DES-014 offline development technical design,Closed,High,Project Owner,architect,SA-DES-014,Project Owner,SA-DES-014/QUESTION-179,2026-10-06,2026-10-06
 QUESTION-180,question,Architect approval of BA-DES-015 offline development business design,Closed,High,architect,ba,BA-DES-015,architect,BA-DES-015/QUESTION-180,2026-10-06,2026-10-06
@@ -799,9 +799,9 @@ DEV-STORY-077,dev_story,Author offline REST SDK contracts: Legacy v1 Ontology co
 DEV-STORY-078,dev_story,Author offline REST SDK contracts: Admin organization authorization and markings,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-078,2026-10-06,2026-10-06
 DEV-STORY-079,dev_story,Author offline REST SDK contracts: v2 Ontology schema and interface contracts,Deployment,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-079,2026-10-06,2026-11-18
 DEV-STORY-080,dev_story,Author offline REST SDK contracts: Filesystem governance audit and application registration,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-080,2026-10-06,2026-10-06
-DEV-STORY-081,dev_story,Author offline REST SDK contracts: v2 Ontology objects sets scenarios and transactions,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-081,2026-10-06,2026-10-07
+DEV-STORY-081,dev_story,Author offline REST SDK contracts: v2 Ontology objects sets scenarios and transactions,Deployment,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-081,2026-10-06,2026-11-28
 DEV-STORY-082,dev_story,Author offline REST SDK contracts: Datasets across both API versions,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-082,2026-10-06,2026-10-06
-DEV-STORY-083,dev_story,Author offline REST SDK contracts: v2 Ontology actions query attachments and typed properties,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-083,2026-10-06,2026-10-07
+DEV-STORY-083,dev_story,Author offline REST SDK contracts: v2 Ontology actions query attachments and typed properties,QA,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-083,2026-10-06,2026-11-21
 DEV-STORY-084,dev_story,Author offline REST SDK contracts: Pipeline orchestration checkpoints and health,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-084,2026-10-06,2026-10-06
 DEV-STORY-085,dev_story,Author offline REST SDK contracts: Functions REST invocation and metadata,Deployment,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-085,2026-10-06,2026-10-20
 DEV-STORY-086,dev_story,Author offline REST SDK contracts: Legacy v1 Ontology contracts,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-086,2026-10-06,2026-10-06
@@ -809,7 +809,7 @@ DEV-STORY-087,dev_story,Author offline REST SDK contracts: AIP agents language a
 DEV-STORY-088,dev_story,Author offline REST SDK contracts: v2 Ontology schema and interface contracts,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-088,2026-10-06,2026-10-06
 DEV-STORY-089,dev_story,Author offline REST SDK contracts: Connectivity streams and SQL queries,QA,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-089,2026-10-06,2026-11-17
 DEV-STORY-090,dev_story,Author offline REST SDK contracts: v2 Ontology objects sets scenarios and transactions,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-090,2026-10-06,2026-10-06
-DEV-STORY-091,dev_story,Author offline REST SDK contracts: Media Sets and Widgets REST contracts,Development,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-091,2026-10-06,2026-10-07
+DEV-STORY-091,dev_story,Author offline REST SDK contracts: Media Sets and Widgets REST contracts,QA,High,python-developer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-091,2026-10-06,2026-11-23
 DEV-STORY-092,dev_story,Author offline REST SDK contracts: v2 Ontology actions query attachments and typed properties,Duplicated,High,ba,ba,FEATURE-015,,FEATURE-015/DEV-STORY-092,2026-10-06,2026-10-06
 QUESTION-183,question,BA peer review of expanded full-SDK REST architecture,Closed,High,ba,architect,WORK-004,ba,WORK-004/QUESTION-183,2026-10-06,2026-10-06
 DEV-STORY-093,dev_story,Independently verify complete offline REST SDK development coverage,Development,High,qa-engineer,ba,FEATURE-015,,FEATURE-015/DEV-STORY-093,2026-10-06,2026-10-06
@@ -818,10 +818,10 @@ QUESTION-185,question,Lead Developer approval of revised BA-DES-015 complete RES
 QUESTION-186,question,Record durable Lead Developer approval of BA-DES-015 revision2,Closed,High,tech-lead,ba,BA-DES-015,tech-lead,BA-DES-015/QUESTION-186,2026-10-06,2026-10-06
 BUG-005,bug,Preserve tracker comments during same-second writes,Closed,High,qa-engineer,project-manager,,,BUG-005,2026-10-06,2026-10-12
 DESIGN-061,design,DEV-STORY-061: Groom technical scope and estimate,Closed,High,tech-lead,tech-lead,DEV-STORY-061,,DEV-STORY-061/DESIGN-061,2026-10-06,2026-10-06
-DEV-061,development,DEV-STORY-061: Author offline knowledge and examples,In Progress,High,python-developer,tech-lead,DEV-STORY-061,,DEV-STORY-061/DEV-061,2026-10-06,2026-10-06
-UNITTEST-061,unittest,DEV-STORY-061: Verify owned example and contract behavior,Open,High,python-developer,tech-lead,DEV-STORY-061,,DEV-STORY-061/UNITTEST-061,2026-10-06,2026-10-06
-CODEREVIEW-062,codereview,DEV-STORY-061: Review source fidelity and local completeness,New,High,architect,tech-lead,DEV-STORY-061,,DEV-STORY-061/CODEREVIEW-062,2026-10-06,2026-10-06
-TESTCASE-061,testcase,DEV-STORY-061: Design independent offline topic cases,Open,High,qa-engineer,tech-lead,DEV-STORY-061,,DEV-STORY-061/TESTCASE-061,2026-10-06,2026-10-06
+DEV-061,development,DEV-STORY-061: Author offline knowledge and examples,Closed,High,python-developer,tech-lead,DEV-STORY-061,,DEV-STORY-061/DEV-061,2026-10-06,2026-11-23
+UNITTEST-061,unittest,DEV-STORY-061: Verify owned example and contract behavior,Closed,High,python-developer,tech-lead,DEV-STORY-061,,DEV-STORY-061/UNITTEST-061,2026-10-06,2026-11-23
+CODEREVIEW-062,codereview,DEV-STORY-061: Review source fidelity and local completeness,Closed,High,architect,tech-lead,DEV-STORY-061,,DEV-STORY-061/CODEREVIEW-062,2026-10-06,2026-11-23
+TESTCASE-061,testcase,DEV-STORY-061: Design independent offline topic cases,Closed,High,qa-engineer,tech-lead,DEV-STORY-061,,DEV-STORY-061/TESTCASE-061,2026-10-06,2026-11-24
 TESTEXEC-061,testexec,DEV-STORY-061: Execute independent offline topic acceptance,Open,High,qa-engineer,tech-lead,DEV-STORY-061,,DEV-STORY-061/TESTEXEC-061,2026-10-06,2026-10-06
 DESIGN-062,design,Plan independent complete REST acceptance,Closed,High,qa-engineer,qa-engineer,DEV-STORY-093,,DEV-STORY-093/DESIGN-062,2026-10-06,2026-10-06
 DESIGN-063,design,DEV-STORY-062: Groom technical scope and estimate,Closed,High,tech-lead,tech-lead,DEV-STORY-062,,DEV-STORY-062/DESIGN-063,2026-10-06,2026-10-06
@@ -861,7 +861,7 @@ DESIGN-068,design,DEV-STORY-073 design J13 governance REST contracts,Closed,High
 DEV-068,development,DEV-STORY-073 development J13 governance REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-073,,DEV-STORY-073/DEV-068,2026-10-06,2026-11-18
 UNITTEST-067,unittest,DEV-STORY-073 unittest J13 governance REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-073,,DEV-STORY-073/UNITTEST-067,2026-10-06,2026-11-18
 CODEREVIEW-068,codereview,DEV-STORY-073 codereview J13 governance REST contracts,Closed,High,architect,tech-lead,DEV-STORY-073,,DEV-STORY-073/CODEREVIEW-068,2026-10-06,2026-11-18
-TESTCASE-067,testcase,DEV-STORY-073 testcase J13 governance REST contracts,In Progress,High,qa-engineer,tech-lead,DEV-STORY-073,,DEV-STORY-073/TESTCASE-067,2026-10-06,2026-11-19
+TESTCASE-067,testcase,DEV-STORY-073 testcase J13 governance REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-073,,DEV-STORY-073/TESTCASE-067,2026-10-06,2026-11-23
 TESTEXEC-067,testexec,DEV-STORY-073 testexec J13 governance REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-073,,DEV-STORY-073/TESTEXEC-067,2026-10-06,2026-10-06
 DESIGN-069,design,DEV-STORY-087 design J14 AIP REST contracts,Closed,High,tech-lead,tech-lead,DEV-STORY-087,,DEV-STORY-087/DESIGN-069,2026-10-06,2026-10-06
 DEV-069,development,DEV-STORY-087 development J14 AIP REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-087,,DEV-STORY-087/DEV-069,2026-10-06,2026-10-29
@@ -892,10 +892,10 @@ CODEREVIEW-073,codereview,DEV-STORY-067: Review Branching and security source fi
 TESTCASE-072,testcase,DEV-STORY-067: Define independent Branching and security cases,Open,High,qa-engineer,tech-lead,DEV-STORY-067,,DEV-STORY-067/TESTCASE-072,2026-10-07,2026-10-07
 TESTEXEC-072,testexec,DEV-STORY-067: Execute offline Branching and security acceptance,Open,High,qa-engineer,tech-lead,DEV-STORY-067,,DEV-STORY-067/TESTEXEC-072,2026-10-07,2026-10-07
 DESIGN-073,design,DEV-STORY-068: Finalize bounded grooming,Closed,High,tech-lead,tech-lead,DEV-STORY-068,,DEV-STORY-068/DESIGN-073,2026-10-07,2026-10-07
-DEV-073,development,DEV-STORY-068: Author offline Production operations,In Progress,High,python-developer,tech-lead,DEV-STORY-068,,DEV-STORY-068/DEV-073,2026-10-07,2026-10-07
-UNITTEST-073,unittest,DEV-STORY-068: Verify Production operations examples,In Progress,High,python-developer,tech-lead,DEV-STORY-068,,DEV-STORY-068/UNITTEST-073,2026-10-07,2026-10-07
-CODEREVIEW-074,codereview,DEV-STORY-068: Review Production operations source fidelity,New,High,architect,tech-lead,DEV-STORY-068,,DEV-STORY-068/CODEREVIEW-074,2026-10-07,2026-10-07
-TESTCASE-073,testcase,DEV-STORY-068: Define independent Production operations cases,Open,High,qa-engineer,tech-lead,DEV-STORY-068,,DEV-STORY-068/TESTCASE-073,2026-10-07,2026-10-07
+DEV-073,development,DEV-STORY-068: Author offline Production operations,Closed,High,python-developer,tech-lead,DEV-STORY-068,,DEV-STORY-068/DEV-073,2026-10-07,2026-11-24
+UNITTEST-073,unittest,DEV-STORY-068: Verify Production operations examples,Closed,High,python-developer,tech-lead,DEV-STORY-068,,DEV-STORY-068/UNITTEST-073,2026-10-07,2026-11-24
+CODEREVIEW-074,codereview,DEV-STORY-068: Review Production operations source fidelity,Closed,High,architect,tech-lead,DEV-STORY-068,,DEV-STORY-068/CODEREVIEW-074,2026-10-07,2026-11-24
+TESTCASE-073,testcase,DEV-STORY-068: Define independent Production operations cases,Closed,High,qa-engineer,tech-lead,DEV-STORY-068,,DEV-STORY-068/TESTCASE-073,2026-10-07,2026-11-28
 TESTEXEC-073,testexec,DEV-STORY-068: Execute offline Production operations acceptance,Open,High,qa-engineer,tech-lead,DEV-STORY-068,,DEV-STORY-068/TESTEXEC-073,2026-10-07,2026-10-07
 DESIGN-074,design,DEV-STORY-071 design identity and membership lifecycle REST contracts,Closed,High,tech-lead,tech-lead,DEV-STORY-071,,DEV-STORY-071/DESIGN-074,2026-10-07,2026-10-07
 DEV-074,development,DEV-STORY-071 development identity and membership lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-071,,DEV-STORY-071/DEV-074,2026-10-07,2026-10-28
@@ -935,17 +935,17 @@ CODEREVIEW-080,codereview,DEV-STORY-079 codereview v2 Ontology schema and interf
 TESTCASE-079,testcase,DEV-STORY-079 testcase v2 Ontology schema and interface lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-079,,DEV-STORY-079/TESTCASE-079,2026-10-07,2026-11-18
 TESTEXEC-079,testexec,DEV-STORY-079 testexec v2 Ontology schema and interface lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-079,,DEV-STORY-079/TESTEXEC-079,2026-10-07,2026-11-18
 DESIGN-080,design,DEV-STORY-081 design v2 Ontology object set scenario and transaction lifecycle REST contracts,Closed,High,tech-lead,tech-lead,DEV-STORY-081,,DEV-STORY-081/DESIGN-080,2026-10-07,2026-10-07
-DEV-080,development,DEV-STORY-081 development v2 Ontology object set scenario and transaction lifecycle REST contracts,Resolved,High,python-developer,tech-lead,DEV-STORY-081,,DEV-STORY-081/DEV-080,2026-10-07,2026-11-19
-UNITTEST-080,unittest,DEV-STORY-081 unittest v2 Ontology object set scenario and transaction lifecycle REST contracts,Resolved,High,python-developer,tech-lead,DEV-STORY-081,,DEV-STORY-081/UNITTEST-080,2026-10-07,2026-11-19
-CODEREVIEW-081,codereview,DEV-STORY-081 codereview v2 Ontology object set scenario and transaction lifecycle REST contracts,Correction,High,python-developer,tech-lead,DEV-STORY-081,,DEV-STORY-081/CODEREVIEW-081,2026-10-07,2026-11-19
-TESTCASE-080,testcase,DEV-STORY-081 testcase v2 Ontology object set scenario and transaction lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-081,,DEV-STORY-081/TESTCASE-080,2026-10-07,2026-10-07
-TESTEXEC-080,testexec,DEV-STORY-081 testexec v2 Ontology object set scenario and transaction lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-081,,DEV-STORY-081/TESTEXEC-080,2026-10-07,2026-10-07
+DEV-080,development,DEV-STORY-081 development v2 Ontology object set scenario and transaction lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-081,,DEV-STORY-081/DEV-080,2026-10-07,2026-11-21
+UNITTEST-080,unittest,DEV-STORY-081 unittest v2 Ontology object set scenario and transaction lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-081,,DEV-STORY-081/UNITTEST-080,2026-10-07,2026-11-21
+CODEREVIEW-081,codereview,DEV-STORY-081 codereview v2 Ontology object set scenario and transaction lifecycle REST contracts,Closed,High,architect,tech-lead,DEV-STORY-081,,DEV-STORY-081/CODEREVIEW-081,2026-10-07,2026-11-21
+TESTCASE-080,testcase,DEV-STORY-081 testcase v2 Ontology object set scenario and transaction lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-081,,DEV-STORY-081/TESTCASE-080,2026-10-07,2026-11-28
+TESTEXEC-080,testexec,DEV-STORY-081 testexec v2 Ontology object set scenario and transaction lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-081,,DEV-STORY-081/TESTEXEC-080,2026-10-07,2026-11-28
 DESIGN-081,design,DEV-STORY-083 design v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Closed,High,tech-lead,tech-lead,DEV-STORY-083,,DEV-STORY-083/DESIGN-081,2026-10-07,2026-10-07
-DEV-081,development,DEV-STORY-083 development v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Resolved,High,python-developer,tech-lead,DEV-STORY-083,,DEV-STORY-083/DEV-081,2026-10-07,2026-11-19
-UNITTEST-081,unittest,DEV-STORY-083 unittest v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Resolved,High,python-developer,tech-lead,DEV-STORY-083,,DEV-STORY-083/UNITTEST-081,2026-10-07,2026-11-19
-CODEREVIEW-082,codereview,DEV-STORY-083 codereview v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Open,High,architect,tech-lead,DEV-STORY-083,,DEV-STORY-083/CODEREVIEW-082,2026-10-07,2026-11-19
-TESTCASE-081,testcase,DEV-STORY-083 testcase v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-083,,DEV-STORY-083/TESTCASE-081,2026-10-07,2026-10-07
-TESTEXEC-081,testexec,DEV-STORY-083 testexec v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-083,,DEV-STORY-083/TESTEXEC-081,2026-10-07,2026-10-07
+DEV-081,development,DEV-STORY-083 development v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-083,,DEV-STORY-083/DEV-081,2026-10-07,2026-11-21
+UNITTEST-081,unittest,DEV-STORY-083 unittest v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-083,,DEV-STORY-083/UNITTEST-081,2026-10-07,2026-11-21
+CODEREVIEW-082,codereview,DEV-STORY-083 codereview v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Closed,High,architect,tech-lead,DEV-STORY-083,,DEV-STORY-083/CODEREVIEW-082,2026-10-07,2026-11-20
+TESTCASE-081,testcase,DEV-STORY-083 testcase v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-083,,DEV-STORY-083/TESTCASE-081,2026-10-07,2026-11-28
+TESTEXEC-081,testexec,DEV-STORY-083 testexec v2 Ontology Action Query attachment and timeseries lifecycle REST contracts,In Progress,High,qa-engineer,tech-lead,DEV-STORY-083,,DEV-STORY-083/TESTEXEC-081,2026-10-07,2026-11-28
 DESIGN-082,design,DEV-STORY-085 design Function execution value type and version lifecycle REST contracts,Closed,High,tech-lead,tech-lead,DEV-STORY-085,,DEV-STORY-085/DESIGN-082,2026-10-07,2026-10-07
 DEV-082,development,DEV-STORY-085 development Function execution value type and version lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-085,,DEV-STORY-085/DEV-082,2026-10-07,2026-10-19
 UNITTEST-082,unittest,DEV-STORY-085 unittest Function execution value type and version lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-085,,DEV-STORY-085/UNITTEST-082,2026-10-07,2026-10-19
@@ -956,14 +956,14 @@ DESIGN-083,design,DEV-STORY-089 design connectivity stream and SQL query lifecyc
 DEV-083,development,DEV-STORY-089 development connectivity stream and SQL query lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-089,,DEV-STORY-089/DEV-083,2026-10-07,2026-11-17
 UNITTEST-083,unittest,DEV-STORY-089 unittest connectivity stream and SQL query lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-089,,DEV-STORY-089/UNITTEST-083,2026-10-07,2026-11-17
 CODEREVIEW-084,codereview,DEV-STORY-089 codereview connectivity stream and SQL query lifecycle REST contracts,Closed,High,architect,tech-lead,DEV-STORY-089,,DEV-STORY-089/CODEREVIEW-084,2026-10-07,2026-11-17
-TESTCASE-083,testcase,DEV-STORY-089 testcase connectivity stream and SQL query lifecycle REST contracts,In Progress,High,qa-engineer,tech-lead,DEV-STORY-089,,DEV-STORY-089/TESTCASE-083,2026-10-07,2026-11-18
-TESTEXEC-083,testexec,DEV-STORY-089 testexec connectivity stream and SQL query lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-089,,DEV-STORY-089/TESTEXEC-083,2026-10-07,2026-10-07
+TESTCASE-083,testcase,DEV-STORY-089 testcase connectivity stream and SQL query lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-089,,DEV-STORY-089/TESTCASE-083,2026-10-07,2026-11-23
+TESTEXEC-083,testexec,DEV-STORY-089 testexec connectivity stream and SQL query lifecycle REST contracts,In Progress,High,qa-engineer,tech-lead,DEV-STORY-089,,DEV-STORY-089/TESTEXEC-083,2026-10-07,2026-11-23
 DESIGN-084,design,DEV-STORY-091 design Media Set and widget development release lifecycle REST contracts,Closed,High,tech-lead,tech-lead,DEV-STORY-091,,DEV-STORY-091/DESIGN-084,2026-10-07,2026-10-07
-DEV-084,development,DEV-STORY-091 development Media Set and widget development release lifecycle REST contracts,In Progress,High,python-developer,tech-lead,DEV-STORY-091,,DEV-STORY-091/DEV-084,2026-10-07,2026-10-07
-UNITTEST-084,unittest,DEV-STORY-091 unittest Media Set and widget development release lifecycle REST contracts,In Progress,High,python-developer,tech-lead,DEV-STORY-091,,DEV-STORY-091/UNITTEST-084,2026-10-07,2026-11-19
-CODEREVIEW-085,codereview,DEV-STORY-091 codereview Media Set and widget development release lifecycle REST contracts,Blocked,High,architect,tech-lead,DEV-STORY-091,,DEV-STORY-091/CODEREVIEW-085,2026-10-07,2026-10-07
-TESTCASE-084,testcase,DEV-STORY-091 testcase Media Set and widget development release lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-091,,DEV-STORY-091/TESTCASE-084,2026-10-07,2026-10-07
-TESTEXEC-084,testexec,DEV-STORY-091 testexec Media Set and widget development release lifecycle REST contracts,Open,High,qa-engineer,tech-lead,DEV-STORY-091,,DEV-STORY-091/TESTEXEC-084,2026-10-07,2026-10-07
+DEV-084,development,DEV-STORY-091 development Media Set and widget development release lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-091,,DEV-STORY-091/DEV-084,2026-10-07,2026-11-23
+UNITTEST-084,unittest,DEV-STORY-091 unittest Media Set and widget development release lifecycle REST contracts,Closed,High,python-developer,tech-lead,DEV-STORY-091,,DEV-STORY-091/UNITTEST-084,2026-10-07,2026-11-21
+CODEREVIEW-085,codereview,DEV-STORY-091 codereview Media Set and widget development release lifecycle REST contracts,Closed,High,architect,tech-lead,DEV-STORY-091,,DEV-STORY-091/CODEREVIEW-085,2026-10-07,2026-11-23
+TESTCASE-084,testcase,DEV-STORY-091 testcase Media Set and widget development release lifecycle REST contracts,Closed,High,qa-engineer,tech-lead,DEV-STORY-091,,DEV-STORY-091/TESTCASE-084,2026-10-07,2026-11-28
+TESTEXEC-084,testexec,DEV-STORY-091 testexec Media Set and widget development release lifecycle REST contracts,In Progress,High,qa-engineer,tech-lead,DEV-STORY-091,,DEV-STORY-091/TESTEXEC-084,2026-10-07,2026-11-28
 BUG-SUB-024,bug_subtask,Dataset File guide omits composed SDK client path,Closed,High,python-developer,qa-engineer,DEV-STORY-074,,DEV-STORY-074/BUG-SUB-024,2026-10-09,2026-10-11
 BUG-SUB-025,bug_subtask,J12 guide lacks integrated transaction file verification and build outcome,Closed,High,python-developer,qa-engineer,DEV-STORY-075,,DEV-STORY-075/BUG-SUB-025,2026-10-09,2026-10-28
 BUG-SUB-026,bug_subtask,Audit LogFile list guide cannot complete bounded pagination,Closed,High,python-developer,qa-engineer,DEV-STORY-073,,DEV-STORY-073/BUG-SUB-026,2026-10-09,2026-10-11
@@ -1009,7 +1009,7 @@ BUG-SUB-029,bug_subtask,CBAC examples omit marking IDs while asserting marking-s
 BUG-SUB-030,bug_subtask,Admin marking and role batch examples accept empty results,Closed,Medium,python-developer,qa-engineer,DEV-STORY-072,,DEV-STORY-072/BUG-SUB-030,2026-10-16,2026-10-18
 BUG-SUB-031,bug_subtask,Classification parser example loses requested string outcome,Closed,High,python-developer,qa-engineer,DEV-STORY-072,,DEV-STORY-072/BUG-SUB-031,2026-10-16,2026-10-18
 BUG-SUB-032,bug_subtask,DEV-STORY-081 beta REST fixtures omit preview query,Closed,High,python-developer,qa-engineer,DEV-STORY-081,,DEV-STORY-081/BUG-SUB-032,2026-10-16,2026-10-18
-BUG-035,bug,Audit skill omits required log API permission and OAuth scope,Resolved,High,python-developer,qa-engineer,,,BUG-035,2026-10-16,2026-10-26
+BUG-035,bug,Audit skill omits required log API permission and OAuth scope,Closed,High,python-developer,qa-engineer,,,BUG-035,2026-10-16,2026-11-20
 BUG-SUB-033,bug_subtask,DEV-STORY-081 object and link examples lack meaningful result and error checks,Closed,High,python-developer,qa-engineer,DEV-STORY-081,,DEV-STORY-081/BUG-SUB-033,2026-10-16,2026-10-18
 TESTCASE-085,testcase,Review DHT-TC-021 Data Health preview cases,Closed,High,qa-engineer,project-manager,BUG-034,,BUG-034/TESTCASE-085,2026-10-18,2026-10-18
 TESTEXEC-085,testexec,Execute DHT-TC-021 against reviewed release candidates,Closed,High,qa-engineer,project-manager,BUG-034,,BUG-034/TESTEXEC-085,2026-10-18,2026-10-18
@@ -1053,14 +1053,18 @@ TASK-019,task,Capture current FEATURE-015 tracker publication snapshot,Closed,Hi
 TASK-020,task,Publish reviewed BUG-048 tool fix and third-party skills draft checkpoint,Closed,High,devops-engineer,devops-engineer,,,TASK-020,2026-11-16,2026-11-17
 TASK-021,task,Publish REST077 formal acceptance and reviewed REST079 REST089 unit checkpoint,Closed,High,devops-engineer,devops-engineer,,,TASK-021,2026-11-17,2026-11-17
 QUESTION-196,question,Classify legacy Geotemporal CLI availability under supported SDK versions,Closed,High,project-manager,project-manager,DEV-STORY-070,architect,DEV-STORY-070/QUESTION-196,2026-11-17,2026-11-17
-BUG-050,bug,Restore retained Geotemporal latest and historic CLI contracts on admitted SDK versions,Blocked,High,python-developer,project-manager,,,BUG-050,2026-11-17,2026-11-18
-TASK-022,task,Publish reviewed REST073 unit coverage and BUG050 tool correction with paired draft pins,In Progress,High,devops-engineer,devops-engineer,,,TASK-022,2026-11-17,2026-11-18
-BUG-051,bug,CI Security Scan fails on filelock advisories for reviewed tool release candidate,In Progress,High,devops-engineer,project-manager,,,BUG-051,2026-11-18,2026-11-18
+BUG-050,bug,Restore retained Geotemporal latest and historic CLI contracts on admitted SDK versions,Closed,High,python-developer,project-manager,,,BUG-050,2026-11-17,2026-11-21
+TASK-022,task,Publish reviewed REST073 unit coverage and BUG050 tool correction with paired draft pins,Closed,High,devops-engineer,devops-engineer,,,TASK-022,2026-11-17,2026-11-20
+BUG-051,bug,CI Security Scan fails on filelock advisories for reviewed tool release candidate,Closed,High,devops-engineer,project-manager,,,BUG-051,2026-11-18,2026-11-20
 QUESTION-197,question,Confirm TESTEXEC gate interpretation for already Closed implementation tasks,Closed,High,project-manager,project-manager,TESTEXEC-079,architect,TESTEXEC-079/QUESTION-197,2026-11-18,2026-11-18
 QUESTION-198,question,Clarify supported CI dependency scanner remediation for Safety filelock conflict,Closed,High,devops-engineer,devops-engineer,BUG-051,architect,BUG-051/QUESTION-198,2026-11-18,2026-11-18
 QUESTION-199,question,Owner decision on successfully Closed implementation prerequisites for FEATURE-015 TESTEXEC,Closed,High,project-manager,project-manager,QUESTION-197,project-owner,QUESTION-197/QUESTION-199,2026-11-18,2026-11-18
 TASK-023,task,Retain and independently accept REST079 formal evidence,Closed,High,qa-engineer,qa-engineer,,,TASK-023,2026-11-18,2026-11-19
 TASK-024,task,Publish accepted REST079 formal checkpoint and reviewed REST081 REST083 native unit coverage,Closed,High,devops-engineer,devops-engineer,,,TASK-024,2026-11-18,2026-11-19
-TASK-025,task,Remove three temporary filelock CI exceptions after supported Safety fix,Open,High,devops-engineer,devops-engineer,,,TASK-025,2026-11-19,2026-11-19
+TASK-025,task,Remove three temporary filelock CI exceptions after supported Safety fix,In Progress,High,devops-engineer,devops-engineer,,,TASK-025,2026-11-19,2026-11-23
 BUG-052,bug,Honor proxy environment variables in SDK clients and release urgently,Closed,High,tech-lead,project-manager,,,BUG-052,2026-11-19,2026-11-20
 TASK-026,task,Release proxy fix and current tool main to PyPI and Conda,Closed,High,devops-engineer,devops-engineer,,,TASK-026,2026-11-19,2026-11-20
+TASK-027,task,Publish reviewed FEATURE-015 paging and Media/Widget unit draft checkpoint,Closed,High,project-manager,devops-engineer,,,TASK-027,2026-11-21,2026-11-21
+QUESTION-200,question,Choose supported scanner remediation before filelock exception expiry,Closed,High,architect,devops-engineer,TASK-025,architect,TASK-025/QUESTION-200,2026-11-23,2026-11-23
+BUG-SUB-035,bug_subtask,REST089 formal reader gate prevents observations and rejects valid submission dependencies,In Progress,High,python-developer,qa-engineer,DEV-STORY-089,,DEV-STORY-089/BUG-SUB-035,2026-11-24,2026-11-24
+BUG-SUB-036,bug_subtask,Correct production freshness deadline after an empty commit,In Progress,High,python-developer,project-manager,DEV-STORY-068,,DEV-STORY-068/BUG-SUB-036,2026-11-28,2026-11-28

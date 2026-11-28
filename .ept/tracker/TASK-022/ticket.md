@@ -2,12 +2,12 @@
 id: TASK-022
 type: task
 title: Publish reviewed REST073 unit coverage and BUG050 tool correction with paired draft pins
-status: In Progress
+status: Closed
 priority: High
 assignee: devops-engineer
 reporter: devops-engineer
 created: 2026-11-17
-updated: 2026-11-18
+updated: 2026-11-20
 ---
 
 # TASK-022: Publish reviewed REST073 unit coverage and BUG050 tool correction with paired draft pins

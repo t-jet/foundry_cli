@@ -2,13 +2,15 @@
 id: TESTCASE-067
 type: testcase
 title: DEV-STORY-073 testcase J13 governance REST contracts
-status: In Progress
+status: Closed
 created: 2026-10-06
-updated: 2026-11-19
+updated: 2026-11-23
 priority: High
+resolution: Done
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 6
+time_spent_hours: 0.003007415278
 ---
 
 # DEV-STORY-073 testcase

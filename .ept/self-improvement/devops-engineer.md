@@ -573,11 +573,11 @@ Action:
 
 Condition:
 
-- When a draft PR API reports an old base SHA after a new user commit lands on `main`
+- When reviewing or closing a historical draft checkpoint after a new user commit lands on `main`
 
 Action:
 
-- Do verify `main` with `git ls-remote`, record PR API base SHA and mergeability as separately observed fields, and keep draft conflict status explicit. Don't infer current main from the PR API's cached base SHA or claim merge readiness from successful draft pushes.
+- Do verify current `main` separately, bind checkpoint claims to exact published draft heads and gitlinks, and record PR mergeability. Keep newer main changes outside historical checkpoint acceptance; don't infer current main from a PR API cached base SHA or claim merge readiness from successful draft pushes.
 
 ## Improvement: freeze Conda artifacts before parallel install QA
 
@@ -588,3 +588,13 @@ Condition:
 Action:
 
 - Do copy hash-verified packages to separate immutable QA channel, index it, then hand off path and hashes. Don't run rebuilds against QA channel; build may delete package between solver and download.
+
+## Improvement: audit the complete fresh scanner environment
+
+Condition:
+
+- When prototyping a replacement dependency scanner in a fresh virtual environment
+
+Action:
+
+- Do run strict installed-environment audit before and after normal bootstrap-tool upgrades, compare normalized audited package names and versions with installed inventory, and report both results. Fresh ensurepip can leave vulnerable pip/setuptools even when application and scanner dependencies resolve cleanly.

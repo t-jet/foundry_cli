@@ -2,11 +2,11 @@
 id: CODEREVIEW-081
 type: codereview
 title: DEV-STORY-081 codereview v2 Ontology object set scenario and transaction lifecycle REST contracts
-status: Correction
+status: Closed
 created: 2026-10-07
-updated: 2026-11-19
+updated: 2026-11-21
 priority: High
-assignee: python-developer
+assignee: architect
 reporter: tech-lead
 estimated_hours: 12
 ---

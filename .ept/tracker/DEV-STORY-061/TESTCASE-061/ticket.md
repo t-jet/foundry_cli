@@ -2,13 +2,14 @@
 id: TESTCASE-061
 type: testcase
 title: 'DEV-STORY-061: Design independent offline topic cases'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-24
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 3
+time_spent_hours: 3
 ---
 
 # TESTCASE-061: DEV-STORY-061: Design independent offline topic cases

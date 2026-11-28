@@ -2,13 +2,14 @@
 id: TESTCASE-073
 type: testcase
 title: 'DEV-STORY-068: Define independent Production operations cases'
-status: Open
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-28
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 3
+time_spent_hours: 0.5
 ---
 
 # Define independent Production operations cases

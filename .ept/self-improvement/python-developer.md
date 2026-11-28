@@ -415,3 +415,21 @@ Condition:
 Action:
 
 - Do update current behavior hashes and mark every row bound to that guide pending; keep nested historical review evidence and its old hash untouched. Compare JSON against HEAD to prove only affected rows changed. In CRLF trees, preserve unchanged lines and use LF for added lines so `git diff --check` passes.
+
+## Improvement: isolated skills worktree lacks sibling tool checkout
+
+Condition:
+
+- When running skills tests from an isolated worktree under `.ept/tmp` and test setup imports sibling `pal_found_cli_tool` by relative path
+
+Action:
+
+- Do run focused tests there; report broader import failure as setup gap. Run integration suite only where sibling tool checkout exists or provide a matching sibling checkout under `.ept/tmp`.
+
+## Improvement: separate committed harness checks from semantic QA
+
+Condition:
+- When acceptance harness files exist in a committed skills revision but QA-owned prompts and expected decisions are missing
+
+Action:
+- Do run owned structural tests, record exact revision and results, then leave implementation tickets In Progress until QA freezes expected decisions and candidate-bound reader checks pass.

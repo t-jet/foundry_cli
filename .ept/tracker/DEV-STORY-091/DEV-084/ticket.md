@@ -2,13 +2,14 @@
 id: DEV-084
 type: development
 title: DEV-STORY-091 development Media Set and widget development release lifecycle REST contracts
-status: In Progress
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-23
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 32
+time_spent_hours: 1.2148611114955403e-05
 ---
 
 # DEV-STORY-091 development

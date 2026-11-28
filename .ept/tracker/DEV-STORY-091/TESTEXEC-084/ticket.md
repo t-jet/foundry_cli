@@ -2,9 +2,9 @@
 id: TESTEXEC-084
 type: testexec
 title: DEV-STORY-091 testexec Media Set and widget development release lifecycle REST contracts
-status: Open
+status: In Progress
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-28
 priority: High
 assignee: qa-engineer
 reporter: tech-lead

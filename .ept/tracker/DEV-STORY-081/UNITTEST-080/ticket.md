@@ -2,9 +2,9 @@
 id: UNITTEST-080
 type: unittest
 title: DEV-STORY-081 unittest v2 Ontology object set scenario and transaction lifecycle REST contracts
-status: Resolved
+status: Closed
 created: 2026-10-07
-updated: 2026-11-19
+updated: 2026-11-21
 priority: High
 assignee: python-developer
 reporter: tech-lead

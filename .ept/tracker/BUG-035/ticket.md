@@ -2,11 +2,12 @@
 id: BUG-035
 type: bug
 title: Audit skill omits required log API permission and OAuth scope
-status: Resolved
+status: Closed
 affected_version: f30c97242c8fef553b72984bdaf02b3fe52d34db
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-11-20
 priority: High
+resolution: Done
 assignee: python-developer
 reporter: qa-engineer
 component: skills

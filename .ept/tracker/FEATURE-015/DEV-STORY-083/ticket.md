@@ -3,11 +3,11 @@ id: DEV-STORY-083
 type: dev_story
 title: 'Author offline REST SDK contracts: v2 Ontology actions query attachments and typed
   properties'
-status: Development
+status: QA
 feature_request: FEATURE-015
 epic: EPIC-015
 created: 2026-10-06
-updated: 2026-10-07
+updated: 2026-11-21
 priority: High
 assignee: python-developer
 reporter: ba

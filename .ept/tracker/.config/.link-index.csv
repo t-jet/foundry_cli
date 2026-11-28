@@ -1243,7 +1243,6 @@ LINK-01656,DEV-STORY-093,DESIGN-062,Contains,Contains,Contained In,2026-10-06T16
 LINK-01657,TESTEXEC-061,DESIGN-061,DependsOn,Depends On,Is Dependency For,2026-10-06T16:54:11.478763,tech-lead,
 LINK-01658,DEV-061,CODEREVIEW-062,RelatesTo,Relates To,Relates To,2026-10-06T16:54:12.080567,tech-lead,
 LINK-01659,CODEREVIEW-062,DEV-061,RelatesTo,Relates To,Relates To,2026-10-06T16:54:12.692544,tech-lead,
-LINK-01660,DEV-061,CODEREVIEW-062,Blocks,Blocks,Is Blocked By,2026-10-06T16:54:13.737453,tech-lead,
 LINK-01661,CODEREVIEW-062,DEV-STORY-061,RelatesTo,Relates To,Relates To,2026-10-06T16:54:14.347186,tech-lead,
 LINK-01662,DEV-STORY-062,DESIGN-063,Contains,Contains,Contained In,2026-10-06T16:54:23.380440,tech-lead,
 LINK-01663,DEV-STORY-062,DEV-062,Contains,Contains,Contained In,2026-10-06T16:54:28.564435,tech-lead,
@@ -1363,7 +1362,6 @@ LINK-01783,DEV-STORY-068,TESTCASE-073,Contains,Contains,Contained In,2026-10-07T
 LINK-01784,DEV-STORY-068,TESTEXEC-073,Contains,Contains,Contained In,2026-10-07T10:11:39.964308,tech-lead,
 LINK-01785,DEV-073,CODEREVIEW-074,RelatesTo,Relates To,Relates To,2026-10-07T10:11:40.629104,tech-lead,
 LINK-01786,CODEREVIEW-074,DEV-073,RelatesTo,Relates To,Relates To,2026-10-07T10:11:41.291025,tech-lead,
-LINK-01787,DEV-073,CODEREVIEW-074,Blocks,Blocks,Is Blocked By,2026-10-07T10:11:42.354436,tech-lead,
 LINK-01788,CODEREVIEW-074,DEV-STORY-068,RelatesTo,Relates To,Relates To,2026-10-07T10:11:43.007361,tech-lead,
 LINK-01789,DEV-STORY-071,DESIGN-074,Contains,Contains,Contained In,2026-10-07T10:15:28.249943,tech-lead,
 LINK-01790,DEV-STORY-071,DEV-074,Contains,Contains,Contained In,2026-10-07T10:15:32.940066,tech-lead,
@@ -1454,7 +1452,6 @@ LINK-01885,DEV-STORY-091,TESTCASE-084,Contains,Contains,Contained In,2026-10-07T
 LINK-01886,DEV-STORY-091,TESTEXEC-084,Contains,Contains,Contained In,2026-10-07T16:02:17.779732,tech-lead,
 LINK-01887,DEV-084,CODEREVIEW-085,RelatesTo,Relates To,Relates To,2026-10-07T16:02:18.453066,tech-lead,
 LINK-01888,CODEREVIEW-085,DEV-084,RelatesTo,Relates To,Relates To,2026-10-07T16:02:19.122006,tech-lead,
-LINK-01889,DEV-084,CODEREVIEW-085,Blocks,Blocks,Is Blocked By,2026-10-07T16:02:19.801709,tech-lead,
 LINK-01893,BUG-SUB-025,DEV-STORY-074,RelatesTo,Relates To,Relates To,2026-10-09T09:29:15.651134,qa-engineer,J12 staged/committed Dataset File view fix coordinated with orchestration owner
 LINK-01896,TASK-004,WORK-002,ParentChild,Is Parent Of,Is Child Of,2026-10-11T23:22:15.248747,devops-engineer,Register parent-child link for work item WORK-002 (parity with WORK-001 LINK-01468).
 LINK-01898,QUESTION-187,UNITTEST-044,Question,Asks About,Has Question,2026-10-12T00:56:51.705430,python-developer,
@@ -1520,7 +1517,6 @@ LINK-01966,BUG-SUB-029,TESTEXEC-075,RelatesTo,Relates To,Relates To,2026-10-16T2
 LINK-01967,BUG-SUB-030,TESTEXEC-075,RelatesTo,Relates To,Relates To,2026-10-16T20:05:38.444694,qa-engineer,Independent preflight finding; formal TESTEXEC-075 Open
 LINK-01968,BUG-SUB-031,TESTEXEC-075,RelatesTo,Relates To,Relates To,2026-10-16T20:05:42.147389,qa-engineer,Independent preflight finding; formal TESTEXEC-075 Open
 LINK-01969,BUG-SUB-030,BUG-SUB-028,RelatesTo,Relates To,Relates To,2026-10-16T20:05:45.596034,qa-engineer,Same empty get_batch result fixture pattern in separate owned partitions
-LINK-01971,BUG-035,DEV-STORY-061,Blocks,Blocks,Is Blocked By,2026-10-16T20:06:08.255923,qa-engineer,Audit skill access prerequisites block independent offline closure
 LINK-01972,BUG-035,DEV-STORY-043,RelatesTo,Relates To,Relates To,2026-10-16T20:06:11.903429,qa-engineer,Historical Audit skill authoring scope
 LINK-01973,BUG-035,FEATURE-015,RelatesTo,Relates To,Relates To,2026-10-16T20:06:14.817198,qa-engineer,Offline development prerequisite criterion
 LINK-01975,DEV-STORY-071,BUG-SUB-027,Contains,Contains,Contained In,2026-10-17T01:09:24.678829,qa-engineer,Defect subtask in identity REST partition
@@ -1591,7 +1587,6 @@ LINK-02073,TASK-021,DEVOPS-047,RelatesTo,Relates To,Relates To,2026-11-17T09:49:
 LINK-02074,TASK-021,DEV-STORY-077,RelatesTo,Relates To,Relates To,2026-11-17T09:49:28.730892,devops-engineer,
 LINK-02075,TASK-021,DEV-STORY-079,RelatesTo,Relates To,Relates To,2026-11-17T09:49:29.658439,devops-engineer,
 LINK-02076,TASK-021,DEV-STORY-089,RelatesTo,Relates To,Relates To,2026-11-17T09:49:30.594290,devops-engineer,
-LINK-02078,BUG-050,DEV-STORY-070,Blocks,Blocks,Is Blocked By,2026-11-17T14:55:04.115019,project-manager,Retained CLI compatibility defect blocks G6 preservation acceptance pending independent repair verification.
 LINK-02079,BUG-050,FEATURE-015,RelatesTo,Relates To,Relates To,2026-11-17T14:55:05.074441,project-manager,
 LINK-02080,BUG-050,FEATURE-012,RelatesTo,Relates To,Relates To,2026-11-17T14:55:06.062769,project-manager,
 LINK-02081,BUG-050,DEV-STORY-007,RelatesTo,Relates To,Relates To,2026-11-17T14:55:07.028916,project-manager,
@@ -1606,7 +1601,6 @@ LINK-02092,BUG-051,FEATURE-015,RelatesTo,Relates To,Relates To,2026-11-18T08:04:
 LINK-02093,BUG-051,TASK-022,RelatesTo,Relates To,Relates To,2026-11-18T08:04:27.085950,project-manager,
 LINK-02094,BUG-051,BUG-006,RelatesTo,Relates To,Relates To,2026-11-18T08:04:28.035183,project-manager,
 LINK-02095,BUG-051,BUG-050,RelatesTo,Relates To,Relates To,2026-11-18T08:04:29.000010,project-manager,
-LINK-02096,BUG-051,BUG-050,Blocks,Blocks,Is Blocked By,2026-11-18T08:04:29.945648,project-manager,
 LINK-02098,QUESTION-197,TESTEXEC-079,Question,Asks About,Has Question,2026-11-18T08:05:51.078392,project-manager,
 LINK-02100,QUESTION-198,BUG-051,Question,Asks About,Has Question,2026-11-18T08:10:32.928783,devops-engineer,Research and supported scanner remediation decision for BUG-051.
 LINK-02102,QUESTION-199,QUESTION-197,Question,Asks About,Has Question,2026-11-18T13:10:20.453095,project-manager,
@@ -1624,8 +1618,17 @@ LINK-02113,TASK-024,TESTEXEC-079,RelatesTo,Relates To,Relates To,2026-11-18T19:2
 LINK-02114,TASK-025,BUG-051,RelatesTo,Relates To,Relates To,2026-11-19T00:03:28.002776,devops-engineer,
 LINK-02115,TASK-025,TASK-022,RelatesTo,Relates To,Relates To,2026-11-19T00:03:29.005623,devops-engineer,
 LINK-02116,TASK-025,FEATURE-015,RelatesTo,Relates To,Relates To,2026-11-19T00:03:29.961199,devops-engineer,
-LINK-02117,CODEREVIEW-081,DEV-080,Blocks,Blocks,Is Blocked By,2026-11-19T08:54:40.116806,python-developer,Independent review now blocks DEV closure after committed implementation reached Resolved; replaces completed implementation prerequisite.
 LINK-02118,CODEREVIEW-081,DEV-STORY-081,RelatesTo,Relates To,Relates To,2026-11-19T08:54:40.862991,python-developer,Register required review-to-parent Story relationship.
-LINK-02119,CODEREVIEW-082,DEV-081,Blocks,Blocks,Is Blocked By,2026-11-19T08:54:42.684031,python-developer,Independent review now blocks DEV closure after committed implementation reached Resolved; replaces completed implementation prerequisite.
 LINK-02120,CODEREVIEW-082,DEV-STORY-083,RelatesTo,Relates To,Relates To,2026-11-19T08:54:43.463609,python-developer,Register required review-to-parent Story relationship.
 LINK-02121,TASK-026,BUG-052,RelatesTo,Relates To,Relates To,2026-11-19T19:29:16.686859,devops-engineer,Urgent source fix and release scope share acceptance evidence.
+LINK-02122,TASK-027,FEATURE-015,RelatesTo,Relates To,Relates To,2026-11-21T00:26:14.769685,devops-engineer,
+LINK-02123,TASK-027,CODEREVIEW-081,RelatesTo,Relates To,Relates To,2026-11-21T00:26:15.749621,devops-engineer,
+LINK-02124,TASK-027,UNITTEST-084,RelatesTo,Relates To,Relates To,2026-11-21T00:26:16.716711,devops-engineer,
+LINK-02125,TASK-027,DEVOPS-047,RelatesTo,Relates To,Relates To,2026-11-21T00:26:17.696602,devops-engineer,
+LINK-02126,TASK-027,TASK-022,RelatesTo,Relates To,Relates To,2026-11-21T00:26:18.702163,devops-engineer,
+LINK-02128,CODEREVIEW-085,DEV-STORY-091,RelatesTo,Relates To,Relates To,2026-11-21T09:36:24.296906,python-developer,Independent all29-operation architect review supports the story Development-to-QA gate.
+LINK-02130,QUESTION-200,TASK-025,Question,Asks About,Has Question,2026-11-23T09:21:32.203258,devops-engineer,
+LINK-02132,DEV-STORY-089,BUG-SUB-035,Contains,Contains,Contained In,2026-11-24T11:15:18.645651,qa-engineer,
+LINK-02133,BUG-SUB-035,TESTEXEC-083,Blocks,Blocks,Is Blocked By,2026-11-24T11:15:23.084258,qa-engineer,
+LINK-02134,DEV-STORY-068,BUG-SUB-036,Contains,Contains,Contained In,2026-11-28T13:49:58.557667,project-manager,
+LINK-02135,BUG-SUB-036,TESTCASE-073,RelatesTo,Relates To,Relates To,2026-11-28T13:50:02.037925,project-manager,

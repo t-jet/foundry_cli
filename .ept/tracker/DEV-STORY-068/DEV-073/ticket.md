@@ -2,13 +2,14 @@
 id: DEV-073
 type: development
 title: 'DEV-STORY-068: Author offline Production operations'
-status: In Progress
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-24
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 16
+time_spent_hours: 0.4
 ---
 
 # Author offline Production operations

@@ -2,11 +2,12 @@
 id: BUG-051
 type: bug
 title: CI Security Scan fails on filelock advisories for reviewed tool release candidate
-status: In Progress
+status: Closed
 affected_version: 54dfbdefe54820d0722474b7bd2b0095f2eb232e
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-11-20
 priority: High
+resolution: Done
 assignee: devops-engineer
 reporter: project-manager
 component: ci-security

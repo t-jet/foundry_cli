@@ -2,9 +2,9 @@
 id: CODEREVIEW-082
 type: codereview
 title: DEV-STORY-083 codereview v2 Ontology Action Query attachment and timeseries lifecycle REST contracts
-status: Open
+status: Closed
 created: 2026-10-07
-updated: 2026-11-19
+updated: 2026-11-20
 priority: High
 assignee: architect
 reporter: tech-lead

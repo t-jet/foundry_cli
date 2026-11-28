@@ -2,13 +2,14 @@
 id: DEV-061
 type: development
 title: 'DEV-STORY-061: Author offline knowledge and examples'
-status: In Progress
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-23
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 24
+time_spent_hours: 3.5691666804874937e-07
 ---
 
 # DEV-061: DEV-STORY-061: Author offline knowledge and examples

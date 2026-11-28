@@ -2,13 +2,14 @@
 id: TESTCASE-081
 type: testcase
 title: DEV-STORY-083 testcase v2 Ontology Action Query attachment and timeseries lifecycle REST contracts
-status: Open
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-28
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 6
+time_spent_hours: 0.25
 ---
 
 # DEV-STORY-083 testcase

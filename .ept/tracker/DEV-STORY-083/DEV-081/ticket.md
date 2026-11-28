@@ -2,9 +2,9 @@
 id: DEV-081
 type: development
 title: DEV-STORY-083 development v2 Ontology Action Query attachment and timeseries lifecycle REST contracts
-status: Resolved
+status: Closed
 created: 2026-10-07
-updated: 2026-11-19
+updated: 2026-11-21
 priority: High
 assignee: python-developer
 reporter: tech-lead

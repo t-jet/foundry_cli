@@ -2,13 +2,15 @@
 id: TESTCASE-083
 type: testcase
 title: DEV-STORY-089 testcase connectivity stream and SQL query lifecycle REST contracts
-status: In Progress
+status: Closed
 created: 2026-10-07
-updated: 2026-11-18
+updated: 2026-11-23
 priority: High
+resolution: Done
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 6
+time_spent_hours: 0.0029583125
 ---
 
 # DEV-STORY-089 testcase

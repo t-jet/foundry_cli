@@ -2,13 +2,14 @@
 id: UNITTEST-061
 type: unittest
 title: 'DEV-STORY-061: Verify owned example and contract behavior'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-23
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 8
+time_spent_hours: 0.0205694444444444
 ---
 
 # UNITTEST-061: DEV-STORY-061: Verify owned example and contract behavior

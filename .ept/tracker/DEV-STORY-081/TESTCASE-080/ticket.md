@@ -2,13 +2,14 @@
 id: TESTCASE-080
 type: testcase
 title: DEV-STORY-081 testcase v2 Ontology object set scenario and transaction lifecycle REST contracts
-status: Open
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-28
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 6
+time_spent_hours: 1.5
 ---
 
 # DEV-STORY-081 testcase
