@@ -2,13 +2,14 @@
 id: TESTCASE-066
 type: testcase
 title: 'DEV-STORY-064: Define independent Ontology cases'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 3
+time_spent_hours: 1.5
 ---
 
 # Define independent Ontology cases

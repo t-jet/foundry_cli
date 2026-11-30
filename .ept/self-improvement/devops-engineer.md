@@ -1,5 +1,37 @@
 # DevOps Engineer Improvement Memory
 
+## Improvement: reconcile local authorization with active blocker chain
+
+Condition:
+- When owner authorizes local candidate work but tracker still shows active blocking questions
+
+Action:
+- Do record approval and blocker IDs, request responsible roles complete question workflow, and stop source changes until blockers clear. Don't treat permission as tracker resolution or remove active links.
+
+## Improvement: separate candidate preparation from execution authority
+
+Condition:
+- When owner authorizes scanner candidate preparation but source and execution approvals remain pending
+
+Action:
+- Do record non-executing file-level plan, fail-closed negative controls, independent review and exact revision evidence in tracker comments. Keep blockers and expiry hold; don't treat prior prototype or partial approval as CI acceptance.
+
+## Improvement: bound release checks when installs prohibited
+
+Condition:
+- When a deadline-bound dependency review forbids installation or sharing repository data externally
+
+Action:
+- Do query public package metadata without credentials, record UTC timestamps and release dates, and test declared version bounds locally. Cite earlier resolver evidence separately; don't claim a fresh resolver, installed graph, removal, or CI success from metadata alone.
+
+## Improvement: treat shared-host metadata as non-authorization
+
+Condition:
+- When evaluating isolation resources on a shared host without provisioning approval
+
+Action:
+- Do record read-only OS, token and tool metadata separately from unknown resource ownership, availability, delegated permissions and enforcement evidence. Don't infer isolation or approval from installed hypervisor commands; escalate unknown owner to project-owner and keep acceptance blocked.
+
 ## Improvement: read devops transition map before blocking a New ticket
 
 Condition:

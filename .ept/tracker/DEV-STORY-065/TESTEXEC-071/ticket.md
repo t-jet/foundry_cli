@@ -2,13 +2,14 @@
 id: TESTEXEC-071
 type: testexec
 title: 'DEV-STORY-065: Execute offline Compute Modules acceptance'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 8
+time_spent_hours: 2
 ---
 
 # Execute offline Compute Modules acceptance

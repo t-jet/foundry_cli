@@ -2,12 +2,12 @@
 id: TASK-025
 type: task
 title: Remove three temporary filelock CI exceptions after supported Safety fix
-status: In Progress
+status: Blocked
 priority: High
 assignee: devops-engineer
 reporter: devops-engineer
 created: 2026-11-19
-updated: 2026-11-23
+updated: 2026-11-30
 component: ci-security
 due_date: 2026-11-24
 ---

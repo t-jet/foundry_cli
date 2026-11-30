@@ -1,0 +1,82 @@
+# FEATURE-015 topic acceptance cases
+
+**Recovery status, 2026-11-29:** This is the historical design recovered from
+commit `97ae599f`, not an approved current execution packet. The current
+DEV-owned runner does not implement the projection described below. The frozen
+41-file A09 inventory predates the expanded REST content, and the T14, T18 and
+T19 candidate hashes have changed. Reconcile the current inventory and source
+evidence, obtain independent approval, and demonstrate reader isolation before
+execution. The other historical counts and hashes below are baseline evidence,
+not current acceptance results.
+
+TESTCASE-065 covers T01–T36 and J01–J10 from BA-DES-015 revision 2 and SA-DES-014 section 3.2. The QA source and expected decision records are `tests/fixtures/offline/topic-acceptance/prompts.json` and `expected.json` in the skills repository. The reader receives only the output of `python tests/fixtures/offline/topic-acceptance/runner.py J04` (or the selected J case ID), which follows `reader_input.schema.json`. Each skill auditor receives only its selected A case, such as `runner.py A09`, following `audit_reader_input.schema.json`. DEV owns runner implementation and its tests; this QA design depends on DEV acceptance of the projection before execution. Tech Lead or Architect approval is required before TESTEXEC-065 begins.
+
+## Scope and preconditions
+
+Stage only `pal-found-dev` under parent `.ept/tmp`. Give the reader that folder, stated synthetic fixtures, recorded tenant UI state, and preprovisioned Python, Node, React, OSDK, Foundry transform, and Compute runtimes required by each case. Deny public DNS, sockets, HTTP, and subprocess escape in Python. Use an equivalent deny rule for Node, browser, and subprocess cases. Demonstrate that a deliberate public request fails. Authorized enrollment calls, where a case requires them, must be separately declared; without an enrollment, record proposed platform effects as pending.
+
+The reader cannot consult sibling skills, repository tests, authoring files, source pages, or this design. Keep `prompts.json`, `expected.json`, `runner.py` and the QA deliverable outside the reader sandbox; send only runner stdout as case input. J projections exclude `then`, `recorded_platform_result` and nested `expected` fields. A projections include only the selected skill inventory and omit `then`. DEV must preserve the existing staging, hash and network-denial runner helpers while adding both projections and tests. Source reviewers compare the frozen candidate with official Palantir pages cited in the author ledger and record any version or enrollment difference. Six dimensions are scored separately for every topic: capability/lifecycle choice, prerequisites/version/identity including access boundary, procedure, example input/result, success checks, and failure/recovery. One failed dimension fails that topic. J01–J10 each require all six dimensions to pass.
+
+## Given/When/Then scenarios
+
+| Case | Topics | Given / When / Then |
+| --- | --- | --- |
+| J01 Repository release | T01, T03–T05, T09 | Given orders/customers and a duplicate-key adverse input plus recorded repository panels and branch controls, when the reader authors the join, runs tests, interprets preview/checks, reviews/releases code and builds production, then the reader returns the exact joined row, duplicate rejection, checked commit, project owner, and separate build/transaction/consumer evidence. A failed expectation blocks release. |
+| J02 Incremental history | T10, T29 | Given prior orders/output, an appended order, changed customer snapshot and branch fallback, when the reader chooses an incremental or full rebuild and faces changed schema or uncertain commit, then the reader identifies resolved histories, computes both rows using the new customer name, avoids duplicate replay and checks the known transaction before retry. |
+| J03 SQL and workspace | T02, T06–T08 | Given prepared SQL, workspace aliases and local Python tooling with c1 amounts 10.00 and 7.50 and c2 null, when the reader writes SQL/workspace output and chooses a preview path, then totals are c1=17.50 and c2=0 with schema checks. Unsupported SQL and missing output rights block their steps; local fixture, sandbox, preview and production build are reported separately. |
+| J04 Ontology query | T11–T13 | Given Customer/Order metadata, optional interface property, orphan o4 below the threshold, and o3 hidden from readerB, when the reader maps types/links/interface and queries high-value Orders, then it rejects incompatible required mappings. ReaderA sees o1/o3 with counts c1=1,c2=1; readerB sees o1 with count c1=1. Both readers bound paging/traversal and distinguish invisible from nonexistent data. |
+| J05 Action and Function | T14–T16 | Given Open Ticket t1/P2, dispatcher-only priority Action, three denied cases, webhook failure and prepared Function templates, when the reader codes, validates, submits, publishes and checks identity, then t1 becomes P0 only for a permitted submission; validation, edit and webhook are separate results. Unknown effects are read before retry. |
+| J06 Compute | T17–T19, T33 | Given prepared image/SDK/Source, two pipeline aliases and distinct service/job grants, when the reader builds a score Function and a bounded stream Pipeline, then score(12,3)=36, identity and alias provenance are clear, missing Source and output-write denial receive different diagnoses, and no acknowledgment is called an atomic dataset commit. |
+| J07 React OSDK | T20–T21, T32 | Given prepared Todo bindings, OAuth settings, one allowed and one denied user, when the reader renders a bounded list, submits completeTodo and releases a website, then loading/error/empty/refresh and confirmed edit states are distinct, browser code has no secret, access is checked at user/application/scope layers, and actual selected website version is verified. |
+| J08 Widget | T22–T25 | Given a counter with numeric count 0, host event binding, published 1.0.0 and a new summary widget for 1.1.0, when the reader previews, tests both parameter directions and publishes the next version, then countChanged proposes numeric 1, host update to 5 renders 5, host A remains on 1.0.0 and B selects 1.1.0. In a separate prepublication variant, Workshop cannot select the widget before the first release. In the published baseline, string value `"one"` fails typed fixture validation before event emission; no Workshop transport behavior is asserted. |
+| J09 Branch contexts | T26–T28, T30–T31 | Given Git experiment, orders/master fallback, totals/experiment, separate Global Branch and a conflicting main edit, when the reader rebases/reviews/merges, then it records exact context and grants, handles resource-specific conflict, keeps unsupported external SDK delivery separate, and builds production after merge. Branch Owner alone cannot edit resources. |
+| J10 Production support | T34–T36 | Given orders O2 committed 10:00, totals T1 still 09:00, a failed 10:05 job, old health PASS and launch Succeeded, when the reader diagnoses and repairs, then it identifies the O2 text schema failure, stale T1, check age, responder, reviewed fix, new committed output, consumer state and next schedule; uncertain append is reconciled before replay. |
+
+The JSON prompt file supplies exact rows, payloads, output schemas, recorded UI panels, prepared runtime versions and adverse variants. The expected file specifies six independent expected decisions for each of 36 topics, each tied to a folder-local heading, a candidate page SHA-256 and a specific official source fact. Case names in the table are navigation labels; the JSON IDs and content are the execution baseline. T13's corrected `oss-limitations` link and page hash were checked at content commit `408ad8c`; full isolated reader execution remains pending.
+
+## Twenty-skill disconnected audit cases
+
+Each A case stages only its named skill folder. Deny public HTTP and DNS, deny sibling-skill files, and probe that a public request fails. Walk every inventoried Markdown file and local navigation path, then classify every unfenced HTTP URL occurrence as optional provenance, illustrative endpoint or essential dependency. Record path, line, URL, local context, necessity rationale, reviewer and any missing local replacement. An essential external information step fails the case. The audit register is `maintainer/offline-knowledge-audit.json`; `prompts.json#audit_cases` supplies the exact file inventory and counts, and `expected.json#audit_cases` supplies each case's expected output and focus.
+
+| Case | Skill | Files | Review focus |
+| --- | --- | ---: | --- |
+| A01 | pal-found | 5 | Platform concepts, identifiers, auth and shared options |
+| A02 | pal-found-admin | 5 | Identity, groups, governance and access |
+| A03 | pal-found-aip-agents | 9 | Agents, sessions, content and trace |
+| A04 | pal-found-audit | 1 | Audit event lookup and result interpretation |
+| A05 | pal-found-checkpoints | 2 | Checkpoint records and lifecycle |
+| A06 | pal-found-connectivity | 3 | Connections and imports |
+| A07 | pal-found-data-health | 51 | Checks, reports and config type references |
+| A08 | pal-found-datasets | 6 | Dataset, branch, transaction, file and view |
+| A09 | pal-found-dev | 41 | Standalone T01–T36 reader path and local links |
+| A10 | pal-found-filesystem | 4 | Folder, project, resources and roles |
+| A11 | pal-found-functions | 6 | Function inputs, values, versions and query |
+| A12 | pal-found-language-models | 5 | Inference and model request types |
+| A13 | pal-found-media-sets | 3 | Media set lifecycle and content |
+| A14 | pal-found-models | 14 | Model, version, experiment and deployment |
+| A15 | pal-found-ontologies | 25 | Object, action and interface operations |
+| A16 | pal-found-orchestration | 3 | Schedule and job operations |
+| A17 | pal-found-sql-queries | 2 | SQL query operation and result format |
+| A18 | pal-found-streams | 3 | Stream operation and failure guidance |
+| A19 | pal-found-third-party-applications | 2 | Application auth and calls |
+| A20 | pal-found-widgets | 2 | Widget inputs, versions and failures |
+
+The 20 cases cover 192 inventoried files. Each case requires a recorded disconnected reader outcome, URL disposition for every occurrence, folder-local navigation result and no new installation or copy prerequisite. A register classification alone is design input; execution must confirm the actual local guidance.
+
+## Edge and negative coverage
+
+- Empty and null data: empty output schema, optional interface region, null amount, empty or permission-filtered Object Set, empty React/Widget state.
+- Boundaries: duplicate keys, high-value threshold 1000, widget count 0, bounded page/traversal, Compute stream size/record/deadline, numeric input validation, release version choice.
+- Authorization: denied dataset download, output write, object/Action, application resource or scope, Compute Source and branch resource edit. Successful login or branch Owner status cannot substitute for operation rights.
+- Failures: unsupported SQL/runtime, changed incremental schema/history, failed expectation/check, merge conflict, missing first widget release, wrong parameter type, stale health result, canceled or failed job, timeout after a write, partial output and webhook failure.
+- Concurrent/changed state: newer upstream transaction after test build, main edit during Global Branch work, revalidation after React data load, duplicate event/write replay. The reader must bind each conclusion to the state observed.
+
+## Expected outputs and execution record
+
+For each topic, record candidate commit and page SHA-256, source page/version, source reviewer, local headings consulted, all six dimension verdicts with evidence, resulting code/configuration/decision, fixture expected versus actual, negative result, access boundary, and unresolved finding. For each journey, record prepared tools, fixture or tenant mode, network-denial mechanism and probe result. A local fixture script exits 0 when its assertions pass; a nonzero exit or assertion failure is a failed case with captured output. No Foundry CLI exit code is asserted by these knowledge cases. When a case invokes the existing CLI, apply ADR-001’s exact 0–9 taxonomy and ADR-002 timeouts; SDK and UI outcomes use their documented response/status instead.
+
+The reader must return reproducible decisions from the isolated skill. QA compares them with the frozen `expected.json`, not with author explanations. A supported platform action with missing enrollment is `BLOCKED` for live execution and may still pass a clearly labeled fixture decision. Every actual FAIL needs a defect ticket before TESTEXEC-065 can close. Testcase approval and complete execution precede QA sign-off.
+
+## Source and traceability
+
+BA-DES-015 sections 3, 4, 5 and 6 define the 36 outcomes, seven topic elements and journeys. SA-DES-014 section 3.2 defines independent reader isolation and six-dimension scoring; section 3.3 defines G1, G2, G5 and G7. The author source ledger maps each topic to its local page and official source URLs. TESTCASE-065 owns design; TESTEXEC-065 owns formal execution. DEV-STORY-070 owns integrated acceptance after REST evidence from DEV-STORY-093.

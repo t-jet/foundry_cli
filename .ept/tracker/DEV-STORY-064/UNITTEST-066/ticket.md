@@ -2,13 +2,14 @@
 id: UNITTEST-066
 type: unittest
 title: 'DEV-STORY-064: Verify Ontology examples'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-29
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 8
+time_spent_hours: 1
 ---
 
 # Verify Ontology examples

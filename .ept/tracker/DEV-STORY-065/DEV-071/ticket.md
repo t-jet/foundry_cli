@@ -2,13 +2,14 @@
 id: DEV-071
 type: development
 title: 'DEV-STORY-065: Author offline Compute Modules'
-status: In Progress
+status: Closed
 created: 2026-10-06
-updated: 2026-10-07
+updated: 2026-11-29
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 20
+time_spent_hours: 2
 ---
 
 # Author offline Compute Modules

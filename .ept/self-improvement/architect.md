@@ -1,5 +1,73 @@
 # Architect Improvement Memory
 
+## Improvement: verify reader projection before leak verdict
+
+Condition:
+- When private QA fixture stores expected results and runner projects reader input
+
+Action:
+- Do execute projector on exact QA revision and inspect output plus file-access boundary before calling private fields a reader leak.
+
+## Improvement: use own tracker author on delegated review
+
+Condition:
+- When posting independent review to shared ticket from another role's delegation
+
+Action:
+- Do set CLI `--author` to own reviewer role; don't inherit parent agent's role.
+
+## Improvement: preflight mandatory closure fields before unlinking
+
+Condition:
+- When a resolved question requires a resolution field and parent unblock before closure
+
+Action:
+- Do compare required instructions with current type-info allowed fields before removing the blocker; if the field is unavailable, retain link and status, document the conflict, and request workflow clarification. Distinguish approved reviewer roles from confirmed source authority.
+
+## Improvement: process partial owner approval without inventing reviewer authorization
+
+Condition:
+- When owner approves reviewer roles and controls but reserves reviewer identity or source and execution authorization
+
+Action:
+- Do record approved scope and supersede stale partial-decision claims; retain blockers until actual question DoD is met. Distinguish approved reviewer roles from named independent reviewers, source-owner authority, revision-specific review and execution permission.
+- Do distinguish later explicit local implementation and test authorization from still-unapproved remote actions; don't demand the same local authorization again. Check status ownership and recorded time before resolving.
+
+## Improvement: review corrected source guidance in lifecycle order
+
+Condition:
+- When re-reviewing corrected branching guidance against mutable public documentation
+
+Action:
+- Do compare each claimed correction and the complete numbered lifecycle against current source; flag premature post-merge steps and assumed release paths. Hash exact candidate files, distinguish current observations from historical version evidence, and retain separate QA and provenance gates.
+- Do inspect related checks and recovery sections for inherited universal claims; localized fixes and string-order tests can leave contradictory guidance elsewhere. Compare prior working-tree hashes only as Git objects if actually available; otherwise cite the recorded review and report the failed object lookup.
+
+## Improvement: preserve user-required parent state when question resolution auto-restores
+
+Condition:
+- When a resolved QUESTION can auto-restore its blocked parent to a status the user forbids
+
+Action:
+- Do hold the QUESTION before resolution, document the automatic transition conflict and retain the blocker; don't rely on an auto-rule failing.
+
+## Improvement: separate candidate recommendation from owner authority
+
+Condition:
+- When a scanner replacement prototype approaches a fixed exception expiry but implementation authority is absent
+
+Action:
+- Do record evidence limits, accountable owner, independent security and compatibility gates, and fail-closed expiry; create a linked blocking owner QUESTION without implying approval, CI proof, or human notification.
+- Do treat candidate-preparation permission as partial: name proposed owner/reviewer roles as unconfirmed, request missing authority and control acceptance on existing QUESTION, and retain blockers until all DoD are met.
+
+## Improvement: treat isolation candidates as conditional until provisioned controls are evidenced
+
+Condition:
+- When reviewing an offline reader boundary with unknown infrastructure or runtime availability
+
+Action:
+- Do compare candidate with indexed requirements and actual reader/descendant controls; distinguish cooperative guards and no-NIC guests from proven DNS, socket, loopback and filesystem denial. Request DevOps evidence through a blocking QUESTION; preserve prior status and avoid unapproved infrastructure changes or semantic runs.
+- Do bind phased disclosure to separate allowlist hashes, reader identity, guest reset, new nonce and independent canaries per phase. Freeze blind answers before named inputs; don't transfer canary results across projections or sessions. Keep active QA blocker until observed proof exists.
+
 ## Improvement History
 
 ## Improvement: for merge reviews, prove the non-taken side carries no unique content before accepting a resolve-all-to-one-side tree
@@ -536,28 +604,3 @@ Condition:
 Action:
 
 - Do run the actual authored asset with valid, null, missing-column, string, Boolean, complex, and supported decimal values; inspect what reaches the output write. Check both input and aggregate type guards and compare inline guide code with the runnable asset. Re-run the original failing test after correction before approving.
-## Improvement: bind reused semantic review to current source and definitions
-
-Condition:
-- When approving current SDK guidance using prior independent semantic review
-
-Action:
-- Do compare exact qualified operation/model membership, full frozen source-file SHA values and every current model-definition page SHA with prior accepted proof; review changed behavior pages and fixtures afresh. Don't treat prior counts or passing tests as current semantic approval.
-
-## Improvement: preserve cited proof bytes
-
-Condition:
-- When adding provenance to a proof already cited by SHA in a ticket comment
-
-Action:
-- Do write an addendum at a new path and hash it; don't overwrite the cited artifact. If an overwrite occurs, restore exact cited bytes before ending work.
-
-
-## Improvement: scanner compatibility needs resolved extras graph
-
-Condition:
-- When replacing security scanner to resolve vulnerable transitive dependency
-
-Action:
-- Do inspect full resolved product, dev, and scanner graph with requested extras and patched constraint; direct scanner metadata can hide vulnerable transitive bounds. Record OS/Python scope, report path, package versions, and dry-run limit before recommending CI change.
-

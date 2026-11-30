@@ -2,11 +2,11 @@
 id: DEV-STORY-064
 type: dev_story
 title: Author local Ontology Actions and runtime Function procedures
-status: Development
+status: QA
 feature_request: FEATURE-015
 epic: EPIC-015
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-29
 priority: High
 assignee: python-developer
 reporter: ba

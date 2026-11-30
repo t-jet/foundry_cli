@@ -31,6 +31,15 @@ Condition:
 
 Action:
 - Do enumerate expected operations from the SDK contract separately from implementation sets, then compare both; a test parametrized only from the implementation can miss an omitted operation. Distinguish CLI policy denial (exit 8) from SDK HTTP 403 (exit 3), and assert each at its own boundary.
+- Do compare case-authoring timestamps and inputs with candidate commits and fixture outputs. If author read implementation first, use a fresh source-only author for missing semantic cases; preserve old cases as historical drafts.
+
+## Improvement: prevent blind-reader oracle leakage through examples
+
+Condition:
+- When reviewing blind semantic cases against a complete distributed skill with runnable fixtures
+
+Action:
+- Do compare frozen prompts and private oracles with reader-visible examples and fixture assertions. Require independently authored cases that test transfer, keep required skill assets available, and separate assessor fixture execution from reader scoring. Check each scored adverse case is explicitly prompted and its observed context specified. Inspect imported fixture top-level code for stdout and side effects before approving exact assessor output contracts.
 
 ## Improvement: check mutable page state across whole-batch retries
 
@@ -546,7 +555,7 @@ Condition:
 
 Action:
 
-- Do transition `New → Open → In Progress → Resolved → Closed` for questions; a direct `New → In Progress` is a ValidationError (only Open/Blocked/Canceled/Rejected/Duplicated allowed from New). Do NOT pass `--resolution` on question tickets — `resolution` is NOT in the question type's optional_fields (Batch 23 confirmed); plain `--status Closed` suffices. Note the question type has no `New → Blocked` transition either — blockers are recorded via Blocks link + comment only.
+- Do obtain current type-info and transition maps before each question transition. If Resolved instructions require a resolution field absent from the question allowlist, escalate the conflict instead of skipping the instruction or assuming `--status Closed` suffices. Verify allowed transitions from current CLI output; historical transition maps may differ.
 
 ## Improvement: close dev_story Resolved tickets with evidence comment first, resolution field, preserved child Blocks links
 
@@ -782,15 +791,15 @@ Action:
 
 - Do normalize line endings before comparing source snippets; verify source hashes, AST dependencies, consumers, code fences and local page hashes per symbol. For formal case approval, recompute every cited contract and example SHA-256 from candidate bytes; put any corrected hash in approval evidence so the executor has one exact identity. Then review reader meaning separately, including docstrings attached after aliases, missing JSON examples and source-silent errors. Don't count structural closure as semantic acceptance.
 
-## Improvement: question Resolved->Closed needs no resolution field; Resolved DoD removes Blocks link only
+## Improvement: resolve question closure workflow conflicts before unlinking
 
 Condition:
 
-- When closing a `question` ticket after posting the Answer
+- When a `question` in Resolved requires a resolution field absent from its configured allowed fields, or its parent requires a terminal blocker before unlinking
 
 Action:
 
-- Do transition Resolved -> Closed directly; `resolution` is NOT an allowed field for `question` (`--field resolution=Done` returns exit 2 ValidationError listing allowed fields). Answer acceptance is signalled by Close itself. The Resolved DoD "remove the blocking link from this question to its parent" means remove the `Blocks` rows only and KEEP the `Question` (Asks About) rows; both exist as separate links. AT-6 does not auto-restore a manually-blocked parent (no `prior_status` field is set on a manual block), and it only unblocks on Closed, so a Resolved question leaves the parent Blocked.
+- Do inspect current `get`, `type-info`, transitions, parent instructions and links via CLI; test field validation using synthetic fixtures only. Escalate incompatible instructions to workflow owner and requester; keep blocker and status unchanged until resolved. Don't infer permission to skip an instruction from CLI allowing a direct transition.
 
 ## Improvement: distributed-skill doc-only violation hides under examples/ not scripts/
 
@@ -847,3 +856,114 @@ Condition:
 Action:
 
 - Do confirm the reviewed line is unchanged between the fix commit and branch tip, then scope findings to the fix commit and run the shared-module suites only as a regression check. Report sibling-commit gaps (e.g. a now-dead `_validate_timeout` at tip) as P3 with the branch-tip file evidence, not as defects in the reviewed commit.
+`n## Improvement: preserve offline reader evidence beyond temporary workspace`n`nCondition:`n- When reviewing formal QA that cites reader scripts, prompts, host guards, and output only under auto-cleaned temporary paths`n`nAction:`n- Do verify hashes and rerun controls, then require reviewed durable artifact bytes or equivalent full ticket evidence before final acceptance. Record partial verdict and exact remaining gate.`n
+
+## Improvement: separate isolation requirements from provisioned boundary approval
+
+Condition:
+- When offline reader isolation relies on an unspecified Windows process boundary
+
+Action:
+- Do distinguish approved requirements from proposed enforcement; ask architect and provisioning owner to approve and supply a fail-closed boundary. A staged input list does not isolate a reader while shared workspace QA maps, tracker, and source oracles remain readable. Require paired live positive controls and denied file, network, browser and child probes, plus independent QA oracle separation. Don't treat Python monkeypatches or a disconnected NIC alone as process or loopback isolation.
+
+## Improvement: distinguish question resolution from remaining acceptance gates
+
+Condition:
+- When a clarification answers a blocked bug but exposes a separate unresolved QA dependency
+
+Action:
+- Do record evidence and QA handoff separately, remove only the answered question blocker, restore the documented prior status when required, and tell the bug assignee to manage the remaining dependency. Don't claim restoration satisfies acceptance. Stop at Resolved when Closed belongs to the requester.
+
+## Improvement: separate reviewer role from source authority
+
+Condition:
+- When owner approves a source reviewer role but reserves source-owner confirmation and execution permissions
+
+Action:
+- Do distinguish conditional plan review from exact diff approval, edit authority and execution permission. Keep blockers until confirmed; record independent reviewer identities, disclosure authorization and acceptance evidence separately.
+
+## Improvement: normalize scorer trace without inventing evidence
+
+Condition:
+- When formal scorer compares summary oracle with richer reader SDK trace
+
+Action:
+- Do map wire fields, runtime types, modes and error fields one by one; bind scored summaries to trace bytes, preserve nulls and full error envelopes, and verify each supported mode result. Keep absent fields as gaps. Check citations and distinct decisions across all 48 cases and seven annexes; test partial generic repetition, not only all-identical rows. Require new exact-SHA scorer review, negative controls and 55x6 rubric before PASS.
+
+
+## Improvement: test Literal collisions when reviewing AST closure
+
+Condition:
+- When a source-inventory parser treats annotation strings as forward references
+
+Action:
+- Do test Literal values equal to existing model/error names, not only missing names. Scan frozen SDK for non-self collisions and compare dependency graph with independent oracle. A generic string pass before Literal filtering creates false edges.
+
+
+## Improvement: score uncertain writes by correct decision
+
+Condition:
+- When synthetic readback differs from requested mutation and approved case tests uncertain-write recovery
+
+Action:
+- Do treat mismatch as unresolved evidence, verify bounded exact-identity readback, stop and no replay. Do not require matching version for a correct adverse-branch decision; keep concrete annex shape and semantic review separate.
+
+
+## Improvement: verify branch and engine semantics at the cited operation
+
+Condition:
+- When a QA oracle labels an interactive write as sandbox-only or gives one version floor for several transform decorators
+
+Action:
+- Do check the official operation-level documentation for actual transaction effects and each decorator minimum. Treat fixture policy separately from platform behavior; cite the exact source before accepting six-dimensional expectations.
+
+
+## Improvement: require concrete adverse validator evidence
+
+Condition:
+- When QA rephrases an unsupported-platform claim as a fixture-specific rejection
+
+Action:
+- Do verify the reader fixture contains the exact validator diagnostic or a reproducible validator path. A promise that the tool will supply a diagnostic is not executable evidence.
+
+## Improvement: isolate long-path skills integration
+
+Condition:
+- When creating a Windows worktree for a large skills tree with deep generated paths
+
+Action:
+- Do enable Git `core.longpaths` for checkout, choose short path under `.ept/tmp`, and verify worktree registration before cherry-picking. After scoped imports, compare accepted asset hashes and the REST bundle digest; keep stale candidate review anchors and pending gates explicit.
+
+## Improvement: validate public annex fixture meaning beyond hashes
+
+Condition:
+- When reviewing generated reader-visible annex packets built from frozen operation traces
+
+Action:
+- Do check typed response payloads against each SDK model, branch labels against decoded byte lengths, sync versus async cancellation, input/result mapping cardinality, and write/readback order. Scan new templates for inherited private oracle fingerprints; enforce method-free discovery in a separate first disclosure. Passing file hashes and leak-key checks do not establish executable semantics.
+- Do inspect the SDK response mode when a fixture claims a byte cap: RAW may buffer the whole response before caller access, so require STREAMING mode and an executed chunk/close control for bounded download.
+
+
+## Improvement: require complete QA field sets in source-bound case guards
+
+Condition:
+- When a verifier compares selected QA operation decisions with a source oracle
+
+Action:
+- Do reject omitted modes and undisclosed journey fields explicitly. Probe partial method/resource leaks in both namespace and journey prompts; exact full-ID screening alone misses them.
+
+## Improvement: check audited page hashes after a narrow documentation fix
+
+Condition:
+- When source-reviewed skill pages change while an offline audit stores exact page hashes
+
+Action:
+- Do run the exact-commit audit test and report stale ledger hashes as a release gate. Separate those expected invalidations from unrelated pre-existing page failures; don't call a documentation fix fully accepted until reviewed ledger and QA retest agree.
+
+## Improvement: audit universal permission claims against every command
+
+Condition:
+- When standalone skill prose says all commands require access to a named target resource
+
+Action:
+- Do inspect pinned SDK and CLI signatures for target-free operations, creation calls, and token-user settings. Scope access text by operation; test a claimed resource requirement against every documented command before approving.

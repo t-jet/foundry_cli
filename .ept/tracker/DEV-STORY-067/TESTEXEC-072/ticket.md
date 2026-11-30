@@ -2,9 +2,9 @@
 id: TESTEXEC-072
 type: testexec
 title: 'DEV-STORY-067: Execute offline Branching and security acceptance'
-status: Open
+status: Blocked
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead

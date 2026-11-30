@@ -2,13 +2,14 @@
 id: TESTEXEC-081
 type: testexec
 title: DEV-STORY-083 testexec v2 Ontology Action Query attachment and timeseries lifecycle REST contracts
-status: In Progress
+status: Closed
 created: 2026-10-07
-updated: 2026-11-28
+updated: 2026-11-29
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 10
+time_spent_hours: 1.0
 ---
 
 # DEV-STORY-083 testexec

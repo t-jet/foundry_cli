@@ -1,5 +1,15 @@
 # QA Engineer Improvement Memory
 
+## Improvement: account for import-time fixture output
+
+Condition:
+
+- When an assessor script imports an example module that runs top-level self-checks or logging
+
+Action:
+
+- Do inspect import-time effects and freeze exact combined stdout, stderr and exit contract for the full invocation before requesting test-case approval. Don't assume assertions produce all observed output.
+
 ## Improvement: 3.12 harness needs pytest-asyncio before async suite runs
 
 Condition:
@@ -662,7 +672,7 @@ Condition:
 
 Action:
 
-- Do verify public SDK exception type in installed release; catch that type in recovery code, and flag guide gap if local contract omits translation.
+- Do verify public SDK exception type in installed release; catch that type in recovery code. For uncertain writes, set `Config(max_retries=0)`, count transport writes, and read back state before any replay. Flag guide gap if local contract omits translation.
 
 ## Improvement: separate green tests from release acceptance
 
@@ -775,6 +785,14 @@ Action:
 - Do derive executable method and wire assertions from pinned SDK source; use current official pages for explicit preview and permission context, mark newer fields as version drift, and require tenant verification for live behavior. Keep diagnostic reviewer records separate from formal TESTCASE approval.
 - Do distinguish a beta example's required `preview=True` authoring choice from SDK validation: an optional SDK preview argument may serialize omission or false without client rejection. Assert the actual wire query and leave server enablement to authorized tenant checks.
 
+## Improvement: verify pinned npm exports before widget API defect
+
+Condition:
+- When current platform widget docs use experimental OSDK React names while local guidance pins an older package
+
+Action:
+- Do inspect pinned npm tarball root and experimental type/ESM exports, hash tarball, and classify documented aliases by package version before filing a guide bug. Record current docs as version drift when both paths exist.
+
 ## Improvement: prove proxy routing with local sockets
 
 Condition:
@@ -797,7 +815,7 @@ Condition:
 - When formal cases include an executable reader-submission assessor
 
 Action:
-- Do keep source-first expected results in a private oracle, hash the candidate bundle, and reject wrong wire, wrong result, missing typed error, generic evidence, and unclosed responses with explicit mutant checks. Keep semantic scoring and reader isolation with an independent peer; passing the assessor alone cannot approve a case.
+- Do keep source-first expected results in a private oracle, hash the candidate bundle, and reject wrong wire, wrong result, missing typed error, generic evidence, and unclosed responses with explicit mutant checks. When reader evidence has richer shape than assessor schema, preserve original failure and compare normalized fields separately; seek independent review before accepting normalization. Bind uncertain-write decisions to frozen selected input and observed readback; mismatched version with no replay stays unresolved. Keep semantic scoring and reader isolation with an independent peer; passing assessor alone cannot approve a case.
 
 ## Improvement: verify assertion-based QA launchers reject optimized Python
 
@@ -818,10 +836,11 @@ Action:
 ## Improvement: separate blind discovery from formal reader execution
 
 Condition:
-- When a staged offline reader packet omits exact authorized response/artifact bindings or host isolation proof
+- When staged offline reader packet lacks exact prompts, authorized response/artifact bindings, or reader-process isolation proof
 
 Action:
-- Do record local route and missing-prerequisite decisions as partial discovery, with zero executed case count; keep formal testexec Open until bindings and isolation are proven. Never score site activation from metadata alone.
+- Do verify reader-only prompt contains every identifier demanded by scoring; read pinned Git blobs when current worktree differs, verify source hashes, and freeze blind decisions in tracker comment before oracle. Use different reader if oracle was exposed in prior turn. Run pinned synthetic fixture with socket connections denied when prompt requires local proof. Distinguish reader omissions from guide gaps. Record partial discovery with zero formal executed cases. Keep testexec Open until exact prompts, bindings, reader-process isolation and review are proven. Never score site activation from metadata alone.
+- Do search existing isolation QUESTION chains before creating a new blocker. Link the active question to TESTEXEC, document prior status and structural-only results, then mark TESTEXEC Blocked when actual-process isolation is unavailable. Keep page-ledger UNCERTAIN counts separate from release-verifier pending counts.
 
 ## Improvement: put isolated submodule worktrees in parent temporary folder
 
@@ -847,6 +866,9 @@ Condition:
 
 Action:
 - Do extract per-operation method, route, query, body, response type, and named errors from pinned SDK source into QA-owned case evidence. Use that oracle for review; treat example self-checks as runnable readiness only.
+- Do freeze per-ID behavior headings and anchors, per-symbol source fields/constraints/reviewer findings, and exact transport fixture outputs before case approval. Don't count path existence or matrix PASS flags as semantic evidence.
+- Do report AST comparison counts and human-reviewed symbol counts separately; when full review exceeds ticket estimate, split owned review work and mark its exact remaining fraction. Preserve raw-byte hashes while normalizing CRLF only for text checks.
+- Do reuse accepted per-symbol meaning review only when source-file and local-page bytes match the accepted revision. Partition new field-attribute work by immutable IDs and hashes; reconcile definition digest conventions, including decorators and trailing whitespace, before calling a mismatch source drift.
 
 
 ## Improvement: No-enrollment Beta reader decision
@@ -856,4 +878,127 @@ Condition:
 
 Action:
 - Do parse distributed stage labels across full owned inventory, record each blocked method and conditional Stable fallback, and assert zero SDK calls before claiming decision PASS; keep live effects BLOCKED.
+
+## Improvement: normalize QA JSON before commit
+
+Condition:
+- When Python writes large QA JSON artifacts on Windows for Git review
+
+Action:
+- Do normalize line endings to LF before staging, redact local machine paths and hostnames from published copies, record original and published SHA-256 separately, then run git diff --cached --check. Windows CRLF can make every line fail whitespace checks; sanitization changes evidence hashes.
+
+## Improvement: reconcile every oracle with reader-visible inputs
+
+Condition:
+- When one blind journey covers multiple topic oracles
+
+Action:
+- Do map every scored decision and adverse case to facts, observed states, and tasks visible to reader; don't score unstated fixture facts as reader failures. Use synthetic cases distinct from answers already printed in the complete reader-visible skill. Keep fixture checks and private oracle separate from reader inputs; record whether exact cases were frozen before authoring. Preserve historical oracle and source-support revisions.
+- Do score supported and unsupported resources separately in mixed-resource cases; don't let a single-resource fixture suppress required conflict recovery for another resource.
+- Do include shared reader instructions in exact prompt binding; don't require private-rubric outputs reader was never asked to provide.
+
+## Improvement: normalize Git inventory line endings
+
+Condition:
+- When deriving Markdown identity baselines from immutable Git blobs on Windows
+
+Action:
+- Do normalize line endings before matching headings, reject duplicate identities, record complete sorted list and hash, then compare missing and extra sets. Don't interpret raw CRLF regex misses as inventory changes.
+- Do join sorted identities with actual LF (`chr(10)` in Python), not a literal backslash-n passed through a shell command. Compare computed hash with frozen oracle before reporting mismatch.
+
+## Improvement: distinguish current documentation from frozen source
+
+Condition:
+- When current platform documentation contradicts candidate guidance and historical source version is unknown
+
+Action:
+- Do record current-source mismatch as scoped defect, preserve dated source sections and candidate commit, and keep historical-version and tenant behavior unproven. Do make test oracles conditional on documented policy, resource model and supported integration prerequisites.
+
+## Improvement: keep reader output outside frozen transport
+
+Condition:
+- When independent reader receives hashed public transport directory plus separate output location
+
+Action:
+- Do place scripts, pycache and submissions outside transport before first execution; verify exact staged path set and every file SHA against public projection before freezing answer hash. Don't inspect private manifest or scorer.
+
+## Improvement: freeze public transport extension before reader handoff
+
+Condition:
+- When extending frozen public transport with new reader inputs
+
+Action:
+- Do copy exact original tree to isolated candidate, add versioned files only, recompute canonical sorted path/hash projection, and inject negative leak control before independent review. Run each typed fixture through installed SDK response modes; check byte lengths, batch result keys/cardinality and disclosure phases. For bounded downloads, use streaming mode and prove chunk cap, response closure, one request and zero replay; RAW buffers before caller inspection. Keep candidate withheld until reviewer accepts exact bytes.
+
+## Improvement: stage method-free discovery as separate first disclosure
+
+Condition:
+- When blind reader must choose capabilities before named operation material
+
+Action:
+- Do stage only approved skill bytes and method-free prompts in first reader path; compare every staged path/hash to approved projection. Keep named cases, fixtures, annex and template in isolated candidate until discovery answer hash freezes.
+
+## Improvement: replace tracker question template TODOs
+
+Condition:
+- When creating a QUESTION with a documented decision request
+
+Action:
+- Do inspect generated ticket body, replace default TODO acceptance/references with concrete criteria, and record duplicate search, parent prior status and research before Open to In Progress.
+
+## Improvement: validate reader citations and nullable results before freeze
+
+Condition:
+- When a frozen reader submission cites generated Markdown and serializes SDK models
+
+Action:
+- Do resolve every citation anchor against actual headings, preserve explicit null fields with `exclude_none=False`, and list only SDK modes exposed by each method. Do give each case and annex a concrete observed decision before hashing submission.
+
+## Improvement: question resolution decision when field unavailable
+
+Condition:
+- When QUESTION Resolved instructions say set resolution but question type-info lacks resolution in optional fields
+
+Action:
+- Do record Resolution: Done or Canceled with reason in Markdown comment, verify answer and parent restore DoD, then use documented status transition; don't invent --resolution or --field resolution.
+
+## Improvement: verify cross-branch tracker blocker status
+
+Condition:
+- When adding or removing a Blocks link between tickets in different parent branches
+
+Action:
+- Do read back both link and target status; CLI may leave target unchanged. Record prior status, then use documented workflow transition to Blocked or restored status if needed. Don't infer automatic status change from link success.
+
+## Improvement: validate adverse journey behavior through SDK response modes
+
+Condition:
+- When freezing QA cases or reviewing guide recovery for stream cancellation or timed-out writes
+
+Action:
+- Do inspect pinned SDK response wrapper, identifier type, and effect-readback endpoint before writing expected recovery. Match cancellation UUID across calls; use streaming context for bounded chunk tests; leave write effect unresolved when readback cannot prove it. Don't tell reader to inspect transaction state unless an available readback path is named.
+
+## Improvement: separate pending URL disposition from newly introduced URL
+
+Condition:
+- When current audit marks URL rows pending after inventory regeneration
+
+Action:
+- Do match path plus normalized URL against old register, then report prior illustrative or endpoint rows separately from genuinely new citations. Check actual line and context prefix; do not infer semantic acceptance from file hash equality.
+
+## Improvement: separate stale audit bindings from guide failures
+
+Condition:
+- When integrated skills tests fail on page hash or URL line after another story changes a reviewed guide
+
+Action:
+- Do compare pinned guide SHA, line count, actual URL positions and audit review binding across ancestor and descendant; file one audit-owner defect for shared metadata drift. Run prose-policy test separately, and inspect exact guide diff before calling installation instructions a distinct defect.
+
+## Improvement: detect soft-404 source links
+
+Condition:
+- When reviewing optional official source links in a local skill page
+
+Action:
+- Do inspect final response URL and page identity, not HTTP status alone; a 200 response can land on an official 404 page. Log confirmed broken attribution separately from local procedure completeness.
 

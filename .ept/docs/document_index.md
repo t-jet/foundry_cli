@@ -196,6 +196,7 @@ This project follows a structured documentation approach organized into logical 
 
 ### QA Deliverables
 
+- [FEATURE-015 topic acceptance cases](deliverables/qa/FEATURE-015-topic-acceptance-cases.md) — Recovered historical TESTCASE-065 design; current fixture integration and independent approval remain pending.
 - [TESTCASE-004 — AccessControlGuard and PaginationHelper QA Test Cases](deliverables/qa/TESTCASE-004-test-cases.md) — Test case design for DEV-STORY-003 covering ACL precedence, metadata-only allow-list behavior, pagination controls, stderr metadata, parser exposure, and smoke/environment labels.
 - [TESTCASE-005 — Binary Downloads, Sessions, and Tracing QA Test Cases](deliverables/qa/TESTCASE-005-test-cases.md) — Test case design for DEV-STORY-004 covering bounded binary streaming, atomic session persistence, B3 tracing, retry-in-scope behavior, and error serialization.
 - [TESTEXEC-005 — Binary Downloads, Sessions, and Tracing Test Execution Log](deliverables/qa/TESTEXEC-005-execution-log.md) — Execution evidence for DEV-STORY-004 targeted suites; 95/95 tests passed on 2026-07-28.

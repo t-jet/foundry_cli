@@ -2,13 +2,14 @@
 id: TESTCASE-071
 type: testcase
 title: 'DEV-STORY-065: Define independent Compute Modules cases'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-29
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 3
+time_spent_hours: 1.0
 ---
 
 # Define independent Compute Modules cases

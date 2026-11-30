@@ -385,6 +385,7 @@ Condition:
 Action:
 
 - Do git archive <sha> | tar -x -C .ept/tmp/<name> into a scratch tree and run probes against that tree with PYTHONPATH=src, plus the same probe against the parent commit's tree so the defect is shown present before and absent after. Never test through the working copy, which sits on main and does not contain the fix.
+- Do compare reviewed, integration and current guide blob IDs first; for documentation-only checks, prefer read-only Git blobs and in-memory arithmetic when untrusted readers lack OS isolation. Don't transplant a reviewed integration fix into an unrelated dirty worktree.
 
 ## Improvement: system python may lack project deps; use the venv interpreter for probes
 
@@ -406,30 +407,70 @@ Action:
 
 - Do read the SDK schema or the branch fixtures for the exact request payload shape; a minimal placeholder config (e.g. {type: statusCheckConfig}) fails SDK validation, makes requests empty, and yields a false negative. Print exit code and captured stdout on the failure path so an empty capture is distinguishable from a real omission.
 
-## Improvement: changed guide hashes need pending review without rewriting history
+## Improvement: numbered guide navigation must not cap parts
 
 Condition:
-
-- When updating a domain authoring register after correcting a shared behavior guide used by several operations.
+- When a catalog links operations to numbered resource guide parts.
 
 Action:
+- Do discover all canonical numbered siblings, test late parts and duplicate headings, and retain the documented missing-guide fallback.
 
-- Do update current behavior hashes and mark every row bound to that guide pending; keep nested historical review evidence and its old hash untouched. Compare JSON against HEAD to prove only affected rows changed. In CRLF trees, preserve unchanged lines and use LF for added lines so `git diff --check` passes.
-
-## Improvement: isolated skills worktree lacks sibling tool checkout
+## Improvement: reader guard is not a sandbox
 
 Condition:
-
-- When running skills tests from an isolated worktree under `.ept/tmp` and test setup imports sibling `pal_found_cli_tool` by relative path
+- When proving standalone reader isolation with Python-level network patches.
 
 Action:
+- Do test outside-file reads and native child creation with synthetic canaries; report successful escapes as failed isolation, not acceptance. Do require OS-enforced file and network boundaries for every reader runtime before semantic execution.
+- Do use read-only hashes and in-memory controls when host isolation is unverified; don't run reader submissions or change shared host settings. Verify reader identity separately from frozen submission hashes.
 
-- Do run focused tests there; report broader import failure as setup gap. Run integration suite only where sibling tool checkout exists or provide a matching sibling checkout under `.ept/tmp`.
-
-## Improvement: separate committed harness checks from semantic QA
+## Improvement: review audit provenance beyond passing checks
 
 Condition:
-- When acceptance harness files exist in a committed skills revision but QA-owned prompts and expected decisions are missing
+- When refreshing source-review metadata after guide changes.
 
 Action:
-- Do run owned structural tests, record exact revision and results, then leave implementation tickets In Progress until QA freezes expected decisions and candidate-bound reader checks pass.
+- Do distinguish prior full-page review from scoped change review, mark superseded findings, and verify cited test scope independently. Do record local tests separately from remote CI; request publication authorization before any push.
+- Do obtain a fresh reviewer verdict after addressing independent findings; pin corrected file hashes and retain source-version uncertainty. Passing text checks do not approve semantic accuracy.
+
+## Improvement: require reviewer identity explicitly
+
+Condition:
+- When validating independent review metadata.
+
+Action:
+- Do require nonempty reviewer identity before comparing it with author; test missing, empty, same and distinct reviewer values.
+
+## Improvement: review universal claims across related sections
+
+Condition:
+- When skill guidance claims one access, release, or recovery rule applies to every operation in a namespace.
+
+Action:
+- Do compare each operation's pinned SDK route and identifiers before writing broad prerequisites; separate user-scoped, parent-scoped, and resource-scoped calls. Check related result and recovery prose for same claim, then request independent review of corrected immutable candidate.
+
+## Improvement: forward-reference checks must distinguish type syntax from values
+
+Condition:
+- When validating SDK model/error closure from Python AST and string-valued annotations.
+
+Action:
+- Do fail on unresolved qualified symbols in annotation expressions, including compound strings. Skip Literal subtrees in every string-extraction pass, including the permissive graph pass; a matching model name inside Literal must not become a dependency. Keep separate extraction of source-backed non-annotation references. Test missing symbols, non-self name collisions, Literal values, and the full pinned source before regeneration.
+
+## Improvement: probe injected offline denial before staged examples
+
+Condition:
+- When a fixture runner accepts a network-denial callback and copies a skill into a local staging area
+
+Action:
+- Do probe loopback socket and child-process dispatch inside the callback before each example; add a negative test that bypasses each hook and requires the runner to fail. Label process hooks accurately; don't call them an OS sandbox.
+
+
+## Improvement: QA prompt guard must reject partial source answers
+
+Condition:
+- When independent QA prompts must hide selected SDK operation contracts
+
+Action:
+- Do reject resource.method aliases and exact signature/wire field names as well as full operation IDs. Compare expected mode keys to every source mode, not a chosen subset. Pin QA packet bytes and require every journey, adverse decision field, and scoring dimension before testing staged examples.
+

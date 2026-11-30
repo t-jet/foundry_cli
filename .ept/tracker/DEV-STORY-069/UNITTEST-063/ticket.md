@@ -2,13 +2,14 @@
 id: UNITTEST-063
 type: unittest
 title: DEV-STORY-069 unittest full REST catalog and common patterns
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-30
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 8
+time_spent_hours: 0.15
 ---
 
 # UNITTEST-063: DEV-STORY-069 unittest full REST catalog and common patterns

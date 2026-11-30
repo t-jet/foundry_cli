@@ -1,27 +1,27 @@
 counters:
-  task: 27
+  unittest: 84
+  ux_subtask_design: 0
+  sa_subtask_analysis: 16
+  codereview: 87
   design: 84
-  link: 2135
-  epic: 15
-  ux_subtask_analysis: 0
+  testcase: 86
+  devops: 47
+  dev_story: 93
+  task: 27
+  ba_subtask_design: 15
+  testexec: 85
+  bug_subtask: 46
+  workitem: 7
   development: 85
   sa_subtask_design: 14
-  resource_req: 6
-  question: 200
-  ux_subtask_design: 0
-  codereview: 87
-  devops: 47
-  sa_subtask_analysis: 16
-  dev_story: 93
-  testcase: 85
-  ba_subtask_analysis: 16
-  unittest: 84
-  ba_subtask_design: 15
-  bug_subtask: 36
-  workitem: 7
-  feature: 15
+  epic: 15
   bug: 52
-  testexec: 85
+  resource_req: 6
+  question: 218
+  ba_subtask_analysis: 16
+  ux_subtask_analysis: 0
+  feature: 15
+  link: 2205
 padding:
   link: 5
   ticket: 3

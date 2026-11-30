@@ -2,9 +2,9 @@
 id: BUG-SUB-035
 type: bug_subtask
 title: REST089 formal reader gate prevents observations and rejects valid submission dependencies
-status: In Progress
+status: Blocked
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 priority: High
 assignee: python-developer
 reporter: qa-engineer

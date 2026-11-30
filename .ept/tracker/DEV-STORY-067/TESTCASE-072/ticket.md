@@ -2,13 +2,14 @@
 id: TESTCASE-072
 type: testcase
 title: 'DEV-STORY-067: Define independent Branching and security cases'
-status: Open
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 3
+time_spent_hours: 1.25
 ---
 
 # Define independent Branching and security cases

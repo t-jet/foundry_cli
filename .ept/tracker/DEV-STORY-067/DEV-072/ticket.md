@@ -2,13 +2,14 @@
 id: DEV-072
 type: development
 title: 'DEV-STORY-067: Author offline Branching and security'
-status: In Progress
+status: Closed
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-11-29
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 28
+time_spent_hours: 2
 ---
 
 # Author offline Branching and security

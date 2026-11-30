@@ -2,13 +2,14 @@
 id: TESTCASE-070
 type: testcase
 title: 'DEV-STORY-063: Define independent SQL and Code Workspaces cases'
-status: Open
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 3
+time_spent_hours: untracked
 ---
 
 # Define independent SQL and Code Workspaces cases

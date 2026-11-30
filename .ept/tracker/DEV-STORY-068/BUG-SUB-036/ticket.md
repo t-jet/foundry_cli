@@ -2,9 +2,9 @@
 id: BUG-SUB-036
 type: bug_subtask
 title: Correct production freshness deadline after an empty commit
-status: In Progress
+status: Blocked
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 priority: High
 assignee: python-developer
 reporter: project-manager

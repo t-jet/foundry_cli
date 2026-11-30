@@ -2,13 +2,14 @@
 id: TESTEXEC-070
 type: testexec
 title: 'DEV-STORY-063: Execute offline SQL and Code Workspaces acceptance'
-status: Open
+status: Blocked
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead
 estimated_hours: 6
+time_spent_hours: untracked
 ---
 
 # Execute offline SQL and Code Workspaces acceptance

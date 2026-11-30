@@ -1,0 +1,11 @@
+Subject: Read-only verification and isolation blocker
+Created: 2026-11-30T09:58:46
+Updated: 2026-11-30T09:58:46
+---
+## 2026-11-30 verification
+- Indexed BA-DES-015 sections 2-3, SA-DES-014 verification 3.1-3.3 and REST authoring contract require independent isolated reader evidence; synthetic checks are not acceptance.
+- Read-only SHA-256 verification exited 0: reviewed flow manifest 90933b70ca08ebc2cd63c7dc86c4228941c058e45ea1f9d3ca8bbeda89af8232 and both recorded script hashes match; original revision 7 manifest 70f4ec4c1a32367bbe512ccb12f6a3a24d5fcaa76c9898db29ca2086300afa62; historical inventory 2ab7e8da4bdff47f6c7f5f78d3cefdffa47f3f936e59f99ad7b8f52ef84210a0 and all 90 historical file hashes match. No reader submission was run.
+- In-memory merge_verdict controls passed 4/4 (PASS, PENDING, technical FAIL, semantic FAIL); exit 0. They do not prove complete aggregation or QA acceptance.
+- Source inspection: reader_host_v3.py guard returns for paths outside WORKSPACE, so the Python guard alone cannot establish reader file isolation. Its socket and audit patches are not demonstrated OS-enforced isolation of all descendants. The prior architect approval concerned flow logic, not proof of isolation.
+## Blocker and next action
+Prior status In Progress. Active High QUESTION-203 now blocks this bug via LINK-02152; QUESTION-203 is blocked on QUESTION-204 and QUESTION-205 concerning an approved, provisioned and independently evidenced isolation boundary. QUESTION-204 comment 20261130-092541-@devops-engineer says shared-host selection does not establish such a boundary. No host settings or reader submissions were changed or executed. QUESTION-201 and TESTEXEC-083 20261129-025655-@qa-engineer also require a fresh independently identified reader and newly frozen submissions; historical files cannot support formal PASS. After the architecture dependency is resolved, verify that its controls and evidence apply to REST089 and that QA has a fresh identity-bound gate; then QA can run the 49 readers and separate 294-dimension scoring. Fix regression, complete aggregation negative controls, actual time reporting and independent QA remain outstanding. LINK-02133 continues to block TESTEXEC-083.

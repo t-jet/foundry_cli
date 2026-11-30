@@ -327,3 +327,43 @@ Condition:
 Action:
 
 - Do re-run `get` (or `list --parent <id>`) exactly once to confirm the mutation landed before retrying; the operation usually succeeded. Don't create a duplicate ticket or comment on the next attempt.
+
+## Improvement: inventory freeze does not prove semantic audit
+
+Condition:
+
+- When QA freezes large offline skill inventories with file and URL counts
+
+Action:
+
+- Do store candidate commit, per-file hash, URL path/line/context, owner and explicit disposition state. Count URL occurrences separately from unique URLs and Markdown pages. Mark old dispositions needing current-context review and new occurrences pending; don't claim full audit from enumeration or passing structural tests.
+
+## Improvement: inspect projected reader prose after fixture edits
+
+Condition:
+
+- When QA fixtures contain raw `then`/`expected` fields and DEV projects reader cases by dropping known keys
+
+Action:
+
+- Do call actual reader projection for changed journeys and audits, inspect Given/When/adverse prose for answer leakage, and reconcile public counts with private inventory. Don't treat key removal alone as oracle separation.
+
+## Improvement: source reviews must separate live docs from pinned package APIs
+
+Condition:
+
+- When a live official example uses imports different from a pinned SDK package in local guidance
+
+Action:
+
+- Do inspect exact pinned tarball hash plus type and ESM exports before calling local guidance wrong. Record both supported import paths and version scope; recheck local page at accepted integration commit.
+
+## Improvement: reader fixture validators need projected proof
+
+Condition:
+
+- When a QA case uses a synthetic validator to make an adverse result reproducible
+
+Action:
+
+- Do put validator command/rule under fields the DEV reader projector actually passes, run positive and negative inputs, record exact exits/stderr privately, and state fixture scope so a local rejection is not misread as a platform restriction.

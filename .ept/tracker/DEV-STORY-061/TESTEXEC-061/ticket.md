@@ -2,9 +2,9 @@
 id: TESTEXEC-061
 type: testexec
 title: 'DEV-STORY-061: Execute independent offline topic acceptance'
-status: Open
+status: Blocked
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-30
 priority: High
 assignee: qa-engineer
 reporter: tech-lead

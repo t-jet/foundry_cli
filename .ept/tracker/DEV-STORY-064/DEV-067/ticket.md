@@ -2,13 +2,14 @@
 id: DEV-067
 type: development
 title: 'DEV-STORY-064: Author offline Ontology and runtime Functions'
-status: In Progress
+status: Closed
 created: 2026-10-06
-updated: 2026-10-06
+updated: 2026-11-29
 priority: High
 assignee: python-developer
 reporter: tech-lead
 estimated_hours: 28
+time_spent_hours: 1
 ---
 
 # Author offline Ontology and runtime Functions
